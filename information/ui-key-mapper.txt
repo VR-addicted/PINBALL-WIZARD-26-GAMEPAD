@@ -1,0 +1,301 @@
+
+// [BEGIN lopaka generated]
+#include "Org_01.h"
+
+static const unsigned char PROGMEM image_arrow_curved_left_down_decrease_map_index__bits[] = {0x00,0x00,0x0f,0x80,0x00,0x00,0x0f,0x80,0x00,0x00,0x0f,0x80,0x00,0x00,0x0f,0x80,0x00,0x00,0x0f,0x80,0x00,0x01,0xf0,0x00,0x00,0x01,0xf0,0x00,0x00,0x01,0xf0,0x00,0x00,0x01,0xf0,0x00,0x00,0x01,0xf0,0x00,0x00,0x3f,0xf0,0x00,0x00,0x3f,0xf0,0x00,0x00,0x3f,0xf0,0x00,0x00,0x3f,0xf0,0x00,0x00,0x3f,0xf0,0x00,0x00,0x3e,0x00,0x00,0x00,0x3e,0x00,0x00,0x00,0x3e,0x00,0x00,0x00,0x3e,0x00,0x00,0x00,0x3e,0x00,0x00,0xff,0xff,0xff,0x80,0xff,0xff,0xff,0x80,0xff,0xff,0xff,0x80,0xff,0xff,0xff,0x80,0xff,0xff,0xff,0x80,0x07,0xff,0xf0,0x00,0x07,0xff,0xf0,0x00,0x07,0xff,0xf0,0x00,0x07,0xff,0xf0,0x00,0x07,0xff,0xf0,0x00,0x00,0x3e,0x00,0x00,0x00,0x3e,0x00,0x00,0x00,0x3e,0x00,0x00,0x00,0x3e,0x00,0x00,0x00,0x3e,0x00,0x00};
+static const unsigned char PROGMEM image_arrow_curved_right_up_increment_map_index__bits[] = {0x00,0x0f,0xc0,0x00,0x00,0x0f,0xc0,0x00,0x00,0x0f,0xc0,0x00,0x00,0x0f,0xc0,0x00,0x00,0x0f,0xc0,0x00,0x00,0x0f,0xc0,0x00,0x03,0xff,0xff,0x00,0x03,0xff,0xff,0x00,0x03,0xff,0xff,0x00,0x03,0xff,0xff,0x00,0x03,0xff,0xff,0x00,0x03,0xff,0xff,0x00,0xff,0xff,0xff,0xfc,0xff,0xff,0xff,0xfc,0xff,0xff,0xff,0xfc,0xff,0xff,0xff,0xfc,0xff,0xff,0xff,0xfc,0xff,0xff,0xff,0xfc,0x00,0x0f,0xc0,0x00,0x00,0x0f,0xc0,0x00,0x00,0x0f,0xc0,0x00,0x00,0x0f,0xc0,0x00,0x00,0x0f,0xc0,0x00,0x00,0x0f,0xc0,0x00,0x03,0xff,0xc0,0x00,0x03,0xff,0xc0,0x00,0x03,0xff,0xc0,0x00,0x03,0xff,0xc0,0x00,0x03,0xff,0xc0,0x00,0x03,0xff,0xc0,0x00,0x03,0xf0,0x00,0x00,0x03,0xf0,0x00,0x00,0x03,0xf0,0x00,0x00,0x03,0xf0,0x00,0x00,0x03,0xf0,0x00,0x00,0x03,0xf0,0x00,0x00,0xfc,0x00,0x00,0x00,0xfc,0x00,0x00,0x00,0xfc,0x00,0x00,0x00,0xfc,0x00,0x00,0x00,0xfc,0x00,0x00,0x00,0xfc,0x00,0x00,0x00};
+static const unsigned char PROGMEM image_ButtonLeft_call_menu_0__use_changes_temporarely_not_save_on_exit__bits[] = {0x00,0x00,0x3f,0x00,0x00,0x3f,0x00,0x00,0x3f,0x00,0x00,0x3f,0x00,0x00,0x3f,0x00,0x00,0x3f,0x00,0x0f,0xff,0x00,0x0f,0xff,0x00,0x0f,0xff,0x00,0x0f,0xff,0x00,0x0f,0xff,0x00,0x0f,0xff,0x03,0xff,0xff,0x03,0xff,0xff,0x03,0xff,0xff,0x03,0xff,0xff,0x03,0xff,0xff,0x03,0xff,0xff,0xff,0xff,0xff,0xff,0xff,0xff,0xff,0xff,0xff,0xff,0xff,0xff,0xff,0xff,0xff,0xff,0xff,0xff,0x03,0xff,0xff,0x03,0xff,0xff,0x03,0xff,0xff,0x03,0xff,0xff,0x03,0xff,0xff,0x03,0xff,0xff,0x00,0x0f,0xff,0x00,0x0f,0xff,0x00,0x0f,0xff,0x00,0x0f,0xff,0x00,0x0f,0xff,0x00,0x0f,0xff,0x00,0x00,0x3f,0x00,0x00,0x3f,0x00,0x00,0x3f,0x00,0x00,0x3f,0x00,0x00,0x3f,0x00,0x00,0x3f};
+void drawbackground(void) {
+    tft.fillScreen(0x0);
+    // rect 4 save button
+    tft.drawRoundRect(342, 0, 138, 60, 6, 0xFFFF);
+    // rect 3 select button
+    tft.drawRoundRect(170, 0, 170, 60, 6, 0xFFFF);
+    // rect 1 back button
+    tft.drawRoundRect(0, 0, 60, 60, 6, 0xFFFF);
+    // rect 2 new button
+    tft.drawRoundRect(68, 0, 100, 60, 6, 0xFFFF);
+    // ButtonLeft call menu(0) use changes temporarely not save on exit 
+    tft.drawBitmap(17, 10, image_ButtonLeft_call_menu_0__use_changes_temporarely_not_save_on_exit__bits, 24, 42, 0xFFFF);
+    // rect 35
+    tft.fillRoundRect(0, 665, 480, 135, 6, 0x1167);
+    // rect 9
+    tft.fillRoundRect(1, 67, 477, 100, 5, 0x1167);
+    // rect 33
+    tft.fillRoundRect(0, 533, 480, 127, 6, 0x7BA5);
+    // rect 12
+    tft.drawRect(134, 677, 210, 25, 0xFFFF);
+    // rect 14
+    tft.fillRoundRect(132, 626, 210, 25, 12, 0xF206);
+    // rect 14
+    tft.drawRect(134, 756, 210, 25, 0xFFFF);
+    // rect 15
+    tft.fillRoundRect(265, 586, 210, 25, 12, 0xF206);
+    // rect 15
+    tft.drawRoundRect(266, 716, 210, 25, 12, 0xFFFF);
+    // rect 16
+    tft.fillRoundRect(4, 586, 210, 25, 12, 0xF206);
+    // rect 16
+    tft.drawRect(4, 716, 210, 25, 0xFFFF);
+    // rect 12
+    tft.fillRoundRect(134, 547, 210, 25, 12, 0xF206);
+    // rect 9
+    tft.drawRoundRect(0, 66, 479, 101, 6, 0xEF7D);
+    // line 17
+    tft.drawLine(255, 599, 265, 599, 0xFFFF);
+    // line 17
+    tft.drawLine(255, 729, 265, 729, 0xFFFF);
+    // line 18
+    tft.drawLine(223, 599, 214, 599, 0xFFFF);
+    // line 18
+    tft.drawLine(223, 729, 214, 729, 0xFFFF);
+    // line 19
+    tft.drawLine(239, 582, 239, 572, 0xFFFF);
+    // line 19
+    tft.drawLine(239, 712, 239, 702, 0xFFFF);
+    // line 20
+    tft.drawLine(239, 616, 239, 626, 0xFFFF);
+    // line 20
+    tft.drawLine(239, 746, 239, 756, 0xFFFF);
+    // ellipse 13
+    tft.fillEllipse(239, 599, 16, 17, 0xFFFF);
+    // ellipse 13 bubble indicator
+    tft.fillEllipse(239, 728, 16, 16, 0xFFFF);
+    // ellipse 21
+    tft.fillEllipse(241, 596, 12, 12, 0xEF7D);
+    // ellipse 21
+    tft.fillEllipse(241, 726, 12, 12, 0xEF7D);
+    // ellipse 22
+    tft.fillEllipse(245, 723, 5, 6, 0xE73C);
+    // ellipse 22
+    tft.fillEllipse(245, 593, 5, 6, 0xE73C);
+    // rect 34
+    tft.drawRect(64, 646, 1, 1, 0x73AE);
+    // rect 10
+    tft.fillRoundRect(0, 173, 480, 354, 6, 0x7BA5);
+    // rect 36
+    tft.fillRoundRect(382, 670, 65, 37, 5, 0xCEE7);
+    // ellipse 38
+    tft.drawEllipse(457, 677, 5, 5, 0xCEE7);
+    // ellipse 39
+    tft.drawEllipse(457, 677, 6, 6, 0xCEE7);
+    // rect 62
+    tft.fillRoundRect(230, 106, 181, 56, 6, 0x3A05);
+    // rect 41
+    tft.fillRoundRect(420, 107, 58, 59, 5, 0x3128);
+    // rect 44 usb indicator- 3 colors frame white nc, green low speed, blue highspeed
+    tft.drawRoundRect(366, 107, 44, 25, 6, 0xEF7D);
+    // rect 45
+    tft.drawRoundRect(366, 136, 44, 25, 5, 0xEF7D);
+    // rect 53
+    tft.fillRoundRect(264, 137, 97, 23, 3, 0x4B1);
+    // rect 46 x-input indicator
+    tft.drawRoundRect(263, 136, 99, 25, 5, 0xEF7D);
+    // rect 54 bt indicator
+    tft.fillRoundRect(367, 137, 42, 23, 3, 0x24BE);
+    // rect 40
+    tft.fillRoundRect(1, 107, 58, 58, 5, 0x3128);
+    // rect 40
+    tft.drawRoundRect(0, 107, 60, 60, 6, 0xEF7D);
+    // rect 56
+    tft.drawRect(438, 124, 1, 1, 0x3128);
+    // rect 60
+    tft.drawRoundRect(231, 136, 28, 25, 5, 0xEF7D);
+    // rect 61
+    tft.drawRoundRect(231, 107, 131, 25, 5, 0xEF7D);
+    // rect 41
+    tft.drawRoundRect(419, 106, 60, 61, 6, 0xEF7D);
+    // rect 81
+    tft.fillRoundRect(356, 546, 118, 28, 5, 0x4246);
+    // rect 81
+    tft.fillRoundRect(5, 625, 118, 28, 5, 0x4246);
+    // rect 81
+    tft.fillRoundRect(356, 625, 118, 28, 5, 0x4246);
+    // arrow_curved_left_down decrease map[index]
+    tft.drawBitmap(17, 118, image_arrow_curved_left_down_decrease_map_index__bits, 25, 35, 0xFFFF);
+    // arrow_curved_right_up increment map[index]
+    tft.drawBitmap(435, 116, image_arrow_curved_right_up_increment_map_index__bits, 30, 42, 0xFFFF);
+    // rect 77
+    tft.fillRect(362, 554, 90, 12, 0xEF7D);
+    // rect 77
+    tft.fillRect(28, 633, 90, 12, 0xEF7D);
+    // rect 77
+    tft.fillRect(362, 633, 90, 12, 0xEF7D);
+    // rect 79 deadzone indicator
+    tft.fillRect(387, 548, 4, 24, 0xE8EC);
+    // rect 79 gain X
+    tft.fillRect(44, 627, 4, 24, 0x5FA);
+    // rect 79 gain y 
+    tft.fillRect(421, 627, 4, 23, 0x3A96);
+    // ellipse 83 animated water bubble 0 to 20 degrees. in middle postion 4px closer to border decrease size as well
+    tft.fillEllipse(240, 732, 4, 4, 0xEA68);
+    // rect 86
+    tft.fillRoundRect(7, 179, 230, 112, 10, 0x51E2);
+    // rect 86
+    tft.fillRoundRect(7, 295, 230, 112, 10, 0x8B23);
+    // rect 86
+    tft.fillRoundRect(7, 411, 230, 112, 10, 0xAC8B);
+    // rect 86
+    tft.fillRoundRect(243, 179, 230, 112, 10, 0x51E2);
+    // rect 86
+    tft.fillRoundRect(243, 295, 230, 112, 10, 0x8B23);
+    // rect 86
+    tft.fillRoundRect(243, 411, 230, 112, 10, 0xAC8B);
+    // rect 91
+    tft.fillRect(14, 205, 216, 36, 0x5FA);
+    // rect 91
+    tft.fillRoundRect(14, 322, 216, 36, 8, 0x5FA);
+    // rect 91
+    tft.fillRoundRect(14, 438, 216, 36, 8, 0x5FA);
+    // rect 91
+    tft.fillRoundRect(250, 204, 216, 36, 16, 0x5FA);
+    // rect 91
+    tft.fillRoundRect(250, 322, 216, 36, 8, 0x5FA);
+    // rect 91
+    tft.fillRoundRect(249, 438, 216, 36, 8, 0x5FA);
+    // rect 92
+    tft.fillRoundRect(15, 247, 216, 36, 16, 0x11A4);
+    // rect 92
+    tft.fillRect(15, 364, 216, 36, 0x1AA7);
+    // rect 92
+    tft.fillRect(15, 478, 216, 36, 0x1348);
+    // rect 92
+    tft.fillRoundRect(249, 247, 216, 36, 6, 0x11A4);
+    // rect 92
+    tft.fillRect(250, 364, 216, 36, 0x1AA7);
+    // rect 92
+    tft.fillRoundRect(250, 479, 216, 36, 16, 0x1348);
+    // ellipse 118
+    tft.fillEllipse(36, 496, 15, 15, 0xFE00);
+    // ellipse 118
+    tft.fillEllipse(209, 496, 15, 15, 0xFE00);
+    // string 5 new profile - use hardcoded default as template
+    tft.setTextColor(0xFFFF);
+    tft.setTextSize(4);
+    tft.drawString("NEW", 84, 17);
+    // string 6 select and activate current profile, store in bootstrap
+    tft.drawString("SELECT", 183, 17);
+    // string 7 save overwirte profile with actual settings in flash
+    tft.drawString("SAVE", 363, 16);
+    // string 42 profile name
+    tft.setTextColor(0xEF7D);
+    tft.setTextSize(2);
+    tft.drawString("PinballFX Meta Quest XBOX EMULATION", 17, 81);
+    // string 43
+    tft.setTextColor(0xFFCC);
+    tft.setTextSize(4);
+    tft.drawString("Map", 72, 127);
+    // string 43 profile number index
+    tft.setTextSize(6);
+    tft.drawString("01", 154, 113);
+    // string 37 tilt trigger degrees
+    tft.setTextColor(0x0);
+    tft.setTextSize(4);
+    tft.drawString("20", 392, 675);
+    // string 49
+    tft.setTextColor(0xEF7D);
+    tft.setTextSize(2);
+    tft.drawString("x-input", 271, 140);
+    // string 50 VID
+    tft.drawString("045E", 241, 113);
+    // string 50 PID
+    tft.drawString("0B13", 305, 113);
+    // string 51
+    tft.drawString("USB", 371, 113);
+    // string 52
+    tft.drawString("BT", 378, 141);
+    // string 61 playstatioon indicator
+    tft.drawString("PS", 234, 141);
+    // string 61
+    tft.setTextSize(3);
+    tft.drawString(":", 289, 109);
+    // string 64
+    tft.setTextColor(0x1167);
+    tft.setTextSize(4);
+    tft.drawString("Nudge", 10, 546);
+    // string 64
+    tft.setTextColor(0xBDF7);
+    tft.drawString("Gyro", 8, 675);
+    // string 64
+    tft.drawString("hold", 10, 753);
+    // string 64
+    tft.drawString("key B", 359, 753);
+    // string 66 nudge from front send as ........... indicator
+    tft.setTextColor(0xFFCC);
+    tft.setTextSize(2);
+    tft.drawString("Joy leftY+", 141, 553);
+    // string 66
+    tft.drawString("Joy rightY=gyroY", 140, 683);
+    // string 66
+    tft.drawString("Joy rightY=-gyroY", 140, 762);
+    // string 66
+    tft.drawString("Keyboard Menu", 24, 721);
+    // string 66
+    tft.drawString("RT (gyroX)", 277, 721);
+    // string 66 nudge from back send as ......... indicator
+    tft.drawString("Joy leftY-", 140, 631);
+    // string 66
+    tft.drawString("Joy leftX-", 14, 591);
+    // string 66
+    tft.drawString("Joy leftX+", 276, 592);
+    // string 90
+    tft.setTextColor(0xEF7D);
+    tft.drawString("Flipper Left Big", 19, 184);
+    // string 90
+    tft.drawString("Left small button", 19, 301);
+    // string 90
+    tft.drawString("Front Left button", 19, 416);
+    // string 90
+    tft.drawString("Flipper Right Big", 257, 184);
+    // string 90
+    tft.drawString("Right small button", 252, 301);
+    // string 90
+    tft.drawString("Front Right button", 253, 418);
+    // string 66
+    tft.setTextColor(0xFFCC);
+    tft.drawString("GP BUTTON_1 (A)", 260, 450);
+    // string 66
+    tft.drawString("Keyboard key I", 22, 258);
+    // string 66
+    tft.drawString("Keyboard key 6", 260, 260);
+    // string 66 front left button short pressed function >600ms release
+    tft.drawString("GP BUTTON_2 (B)", 21, 450);
+    // string 66 flipper left 1st function
+    tft.drawString("GP LB (bumperL)", 22, 216);
+    // string 66
+    tft.drawString("GP RB (bumperR)", 260, 216);
+    // string 66
+    tft.drawString("Keyboard key 8", 260, 491);
+    // string 66
+    tft.drawString("Keyboard key 5", 21, 375);
+    // string 119 time for detect shift key function - bigger sets all keys to 2nd function
+    tft.setTextColor(0xF206);
+    tft.setTextSize(4);
+    tft.setFreeFont(&Org_01);
+    tft.drawString("600ms", 67, 487);
+    // string 121 decrement time shift key detection 20ms max 980
+    tft.setTextColor(0x0);
+    tft.setFreeFont(NULL);
+    tft.drawString("-", 26, 483);
+    // string 122 increment time shift key detection 20ms max 980
+    tft.setTextSize(5);
+    tft.drawString("+", 197, 479);
+    // string 66 action button links 1st function
+    tft.setTextColor(0xFFCC);
+    tft.setTextSize(2);
+    tft.drawString("GP BUTTON_3 (X)", 21, 333);
+    // string 66
+    tft.drawString("GP BUTTON_3 (X)", 260, 333);
+    // string 66
+    tft.drawString("Keyboard key 5", 260, 375);
+    // string 127
+    tft.setTextColor(0xFF47);
+    tft.setTextSize(3);
+    tft.drawString("X", 10, 629);
+    // string 128
+    tft.drawString("Y", 455, 629);
+    // string 129
+    tft.drawString("D", 455, 550);
+
+}
+// [END lopaka generated]

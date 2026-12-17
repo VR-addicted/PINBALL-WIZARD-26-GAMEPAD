@@ -1,0 +1,4400 @@
+Bluetooth Status
+  enabled: true
+  state: ON
+  address: C0:DD:8A:97:FE:B3
+  name: Quest 3
+  time since enabled: 00:12:45.457
+
+Enable log:
+  10-25 22:06:17.787  Enabled  due to SYSTEM_BOOT by android
+  10-25 22:06:49.196 Disabled  due to APPLICATION_REQUEST by com.oculus.panelapp.settings
+  10-25 22:06:51.319  Enabled  due to APPLICATION_REQUEST by com.oculus.panelapp.settings
+  10-25 22:29:19.065 Disabled  due to APPLICATION_REQUEST by com.oculus.panelapp.settings
+  10-25 22:29:20.745  Enabled  due to APPLICATION_REQUEST by com.oculus.panelapp.settings
+  10-25 22:29:22.127  Enabled  due to RESTARTED by android
+  10-25 22:29:22.347  Enabled  due to RESTARTED by android
+  10-25 22:29:54.076 Disabled  due to APPLICATION_REQUEST by com.oculus.panelapp.settings
+  10-25 22:29:55.561  Enabled  due to APPLICATION_REQUEST by com.oculus.panelapp.settings
+  10-25 22:29:56.973  Enabled  due to RESTARTED by android
+  10-25 22:29:57.163  Enabled  due to RESTARTED by android
+  10-25 23:17:41.805 Disabled  due to APPLICATION_REQUEST by com.oculus.panelapp.settings
+  10-25 23:17:43.082  Enabled  due to APPLICATION_REQUEST by com.oculus.panelapp.settings
+  10-26 02:33:48.288 Disabled  due to APPLICATION_REQUEST by com.oculus.panelapp.settings
+  10-26 02:33:50.732  Enabled  due to APPLICATION_REQUEST by com.oculus.panelapp.settings
+  10-26 02:33:51.208  Enabled  due to RESTARTED by android
+  10-26 02:33:51.433  Enabled  due to RESTARTED by android
+  10-26 02:34:21.772 Disabled  due to APPLICATION_REQUEST by com.oculus.panelapp.settings
+  10-26 02:34:23.148  Enabled  due to APPLICATION_REQUEST by com.oculus.panelapp.settings
+
+Bluetooth crashed 0 times
+
+0 BLE apps registered
+
+BluetoothManagerService:
+  mEnable:true
+  mQuietEnable:false
+  mEnableExternal:true
+  mQuietEnableExternal:false
+
+
+AdapterProperties
+  Name: Quest 3
+  Address: C0:DD:8A:97:FE:B3
+  ScanMode: SCAN_MODE_CONNECTABLE
+  ConnectionState: STATE_DISCONNECTED
+  State: ON
+  MaxConnectedAudioDevices: 5
+  A2dpOffloadEnabled: true
+  Discovering: false
+  DiscoveryEndMs: 1792978469777
+  Bonded devices:
+    DB:20:56:54:01:18 [  LE  ] CORSAIR K83 WRL B2
+    C0:D6:D5:3A:C9:80 [  LE  ] Xbox Wireless Controller
+
+  Scan Mode Changes:
+    10-26 02:34:24.360 (uid/pid=1002/15166) SCAN_MODE_CONNECTABLE
+sSnoopLogSettingAtEnable = EMPTY
+sDefaultSnoopLogSettingAtEnable = null
+
+Enabled Profile Services:
+  A2dpService
+  AvrcpTargetService
+  BatteryService
+  CsipSetCoordinatorService
+  HapClientService
+  HidHostService
+  GattService
+  LeAudioService
+  TbsService
+  MapClientService
+  McpService
+  PbapClientService
+  VolumeControlService
+
+AdapterState:
+ total records=4
+ rec[0]: time=10-26 02:34:24.234 processed=OffState org=OffState dest=TurningBleOnState what=3(0x3) BLE_TURN_ON
+ rec[1]: time=10-26 02:34:24.266 processed=TurningBleOnState org=TurningBleOnState dest=BleOnState what=7(0x7) BLE_STARTED
+ rec[2]: time=10-26 02:34:24.269 processed=BleOnState org=BleOnState dest=TurningOnState what=1(0x1) USER_TURN_ON
+ rec[3]: time=10-26 02:34:24.361 processed=TurningOnState org=TurningOnState dest=OnState what=5(0x5) BREDR_STARTED
+curState=OnState
+
+SilenceDeviceManager:
+  Address            | Is silenced?
+
+BluetoothDatabase:
+  Metadata Changes:
+    10-26 02:34:29.789 (uid/pid=1000/0) XX:XX:XX:XX:4E:21 Metadata created
+    10-26 02:34:29.790 (uid/pid=1000/0) XX:XX:XX:XX:4E:21 MAP_CLIENT connection policy changed: -1 -> 0
+    10-26 02:34:29.791 (uid/pid=1000/0) XX:XX:XX:XX:4E:21 PBAP_CLIENT connection policy changed: -1 -> 0
+    10-26 02:34:39.865 (uid/pid=1000/0) XX:XX:XX:XX:4E:21 setCustomMeta key=0
+    10-26 02:34:39.869 (uid/pid=1000/0) XX:XX:XX:XX:4E:21 setCustomMeta key=1
+    10-26 02:34:39.871 (uid/pid=1000/0) XX:XX:XX:XX:4E:21 setCustomMeta key=2
+    10-26 02:34:39.873 (uid/pid=1000/0) XX:XX:XX:XX:4E:21 setCustomMeta key=3
+    10-26 02:35:00.088 (uid/pid=1002/15166) XX:XX:XX:XX:4E:21 PBAP_CLIENT connection policy changed: 0 -> -1
+    10-26 02:35:00.092 (uid/pid=1002/15166) XX:XX:XX:XX:4E:21 Metadata deleted
+    10-26 02:35:00.094 (uid/pid=1000/0) XX:XX:XX:XX:4E:21 Metadata created
+    10-26 02:35:00.094 (uid/pid=1000/0) XX:XX:XX:XX:4E:21 PBAP_CLIENT connection policy changed: -1 -> 0
+
+Metadata:
+    XX:XX:XX:XX:C9:80 last_active_time=0 {profile connection policy(A2DP=-1|A2DP_SINK=-1|CSIP_SET_COORDINATOR=-1|HEADSET=-1|HEADSET_CLIENT=-1|HID_HOST=100|PAN=-1|PBAP=-1|PBAP_CLIENT=0|MAP=-1|MAP_CLIENT=0|SAP=-1|HAP=-1|HEARING_AID=-1|LE_AUDIO=-1|VOLUME_CONTROL=-1|LE_CALL_CONTROL=-1|LE_BROADCAST_ASSISTANT=-1|BATTERY=100), optional codec(support=-1|enabled=-1), custom metadata(manufacturer_name=0x303A|model_name=0x8001|software_version=0000|hardware_version=0x0000|companion_app=null|main_icon=null|is_untethered_headset=null|untethered_left_icon=null|untethered_right_icon=null|untethered_case_icon=null|untethered_left_battery=null|untethered_right_battery=null|untethered_case_battery=null|untethered_left_charging=null|untethered_right_charging=null|untethered_case_charging=null|enhanced_settings_ui_uri=null|device_type=null|main_battery=null|main_charging=null|main_low_battery_threshold=null|untethered_left_low_battery_threshold=null|untethered_right_low_battery_threshold=null|untethered_case_low_battery_threshold=null|spatial_audio=null|fastpair_customized=null|le_audio=null|gmcs_cccd=null|gtbs_cccd=null), hfp client audio policy(callEstablishAudioPolicy=0|connectingTimeAudioPolicy=0|inBandRingtoneAudioPolicy=0)}
+    XX:XX:XX:XX:4E:21 last_active_time=2 {profile connection policy(A2DP=-1|A2DP_SINK=-1|CSIP_SET_COORDINATOR=-1|HEADSET=-1|HEADSET_CLIENT=-1|HID_HOST=-1|PAN=-1|PBAP=-1|PBAP_CLIENT=0|MAP=-1|MAP_CLIENT=-1|SAP=-1|HAP=-1|HEARING_AID=-1|LE_AUDIO=-1|VOLUME_CONTROL=-1|LE_CALL_CONTROL=-1|LE_BROADCAST_ASSISTANT=-1|BATTERY=-1), optional codec(support=-1|enabled=-1), custom metadata(manufacturer_name=null|model_name=null|software_version=null|hardware_version=null|companion_app=null|main_icon=null|is_untethered_headset=null|untethered_left_icon=null|untethered_right_icon=null|untethered_case_icon=null|untethered_left_battery=null|untethered_right_battery=null|untethered_case_battery=null|untethered_left_charging=null|untethered_right_charging=null|untethered_case_charging=null|enhanced_settings_ui_uri=null|device_type=null|main_battery=null|main_charging=null|main_low_battery_threshold=null|untethered_left_low_battery_threshold=null|untethered_right_low_battery_threshold=null|untethered_case_low_battery_threshold=null|spatial_audio=null|fastpair_customized=null|le_audio=null|gmcs_cccd=null|gtbs_cccd=null), hfp client audio policy(callEstablishAudioPolicy=0|connectingTimeAudioPolicy=0|inBandRingtoneAudioPolicy=0)}
+    XX:XX:XX:XX:01:18 last_active_time=0 {profile connection policy(A2DP=-1|A2DP_SINK=-1|CSIP_SET_COORDINATOR=-1|HEADSET=-1|HEADSET_CLIENT=-1|HID_HOST=100|PAN=-1|PBAP=-1|PBAP_CLIENT=0|MAP=-1|MAP_CLIENT=0|SAP=-1|HAP=-1|HEARING_AID=-1|LE_AUDIO=-1|VOLUME_CONTROL=-1|LE_CALL_CONTROL=-1|LE_BROADCAST_ASSISTANT=-1|BATTERY=100), optional codec(support=-1|enabled=-1), custom metadata(manufacturer_name=null|model_name=null|software_version=null|hardware_version=null|companion_app=null|main_icon=null|is_untethered_headset=null|untethered_left_icon=null|untethered_right_icon=null|untethered_case_icon=null|untethered_left_battery=null|untethered_right_battery=null|untethered_case_battery=null|untethered_left_charging=null|untethered_right_charging=null|untethered_case_charging=null|enhanced_settings_ui_uri=null|device_type=null|main_battery=null|main_charging=null|main_low_battery_threshold=null|untethered_left_low_battery_threshold=null|untethered_right_low_battery_threshold=null|untethered_case_low_battery_threshold=null|spatial_audio=null|fastpair_customized=null|le_audio=null|gmcs_cccd=null|gtbs_cccd=null), hfp client audio policy(callEstablishAudioPolicy=0|connectingTimeAudioPolicy=0|inBandRingtoneAudioPolicy=0)}
+
+Profile: GattService
+  mAdvertisingServiceUuids:
+  mMaxScanFilters: 0
+
+Registered App
+  Scanner:
+      app_if: 1, appName: android.uid.system:1000
+  Client:
+  Server:
+      app_if: 7, appName: android.uid.bluetooth:1002
+      app_if: 8, appName: android.uid.bluetooth:1002
+      app_if: 11, appName: android.uid.bluetooth:1002
+      app_if: 12, appName: android.uid.system:1000
+
+
+GATT Scanner Map
+  Entries: 2
+
+  com.oculus.panelapp.settings
+  LE scans (started/stopped)                                  : 1 / 1
+  Scan time in ms (active/suspend/total)                      : 3046 / 0 / 3046
+  Scan time with mode in ms (Opp/LowPower/Balanced/LowLatency/AmbientDiscovery):0 / 0 / 0 / 3046 / 0
+  Scan mode counter (Opp/LowPower/Balanced/LowLatency/AmbientDiscovery):0 / 0 / 0 / 1 / 0
+  Score                                                       : 3046
+  Total number of results                                     : 24
+  Last 1 scans                                                :
+    10-26 02:34:26 - 3046ms 24 results (2) CB Regular Scan
+      └ Scan Config: [ ScanMode=LOW_LATENCY, callbackType=ALL_MATCHES ]
+
+  android.uid.system:1000 (Registered)
+  LE scans (started/stopped)                                  : 3 / 2
+  Scan time in ms (active/suspend/total)                      : 733253 / 0 / 733253
+  Scan time with mode in ms (Opp/LowPower/Balanced/LowLatency/AmbientDiscovery):0 / 0 / 733253 / 0 / 0
+  Scan mode counter (Opp/LowPower/Balanced/LowLatency/AmbientDiscovery):0 / 0 / 3 / 0 / 0
+  Score                                                       : 183313
+  Total number of results                                     : 320
+  Last 2 scans                                                :
+    10-26 02:34:24 - 5405ms Filter 2 results (1) CB Regular Scan
+      └ Scan Config: [ ScanMode=BALANCED, callbackType=ALL_MATCHES ]
+      └ BluetoothLeScanFilter [ ServiceDataUuid=0000fe2c-0000-1000-8000-00805f9b34fb ServiceData=[] ]
+      └ BluetoothLeScanFilter [ ManufacturerId=6 ManufacturerData=[3, 0, -128] ]
+      └ BluetoothLeScanFilter [ ManufacturerId=76 ManufacturerData=[7] ManufacturerDataMask=[-1] ]
+    10-26 02:35:00 - 667085ms Forced Filter 289 results (1) CB Regular Scan
+      └ Scan Config: [ ScanMode=BALANCED, callbackType=ALL_MATCHES ]
+      └ BluetoothLeScanFilter [ ServiceDataUuid=0000fe2c-0000-1000-8000-00805f9b34fb ServiceData=[] ]
+      └ BluetoothLeScanFilter [ ManufacturerId=6 ManufacturerData=[3, 0, -128] ]
+      └ BluetoothLeScanFilter [ ManufacturerId=76 ManufacturerData=[7] ManufacturerDataMask=[-1] ]
+  Ongoing scans                                               :
+    10-26 02:46:07 - 60763ms Filter 29 results (1) CB Regular Scan
+      └ Scan Config: [ ScanMode=BALANCED, callbackType=ALL_MATCHES ]
+      └ BluetoothLeScanFilter [ ServiceDataUuid=0000fe2c-0000-1000-8000-00805f9b34fb ServiceData=[] ]
+      └ BluetoothLeScanFilter [ ManufacturerId=6 ManufacturerData=[3, 0, -128] ]
+      └ BluetoothLeScanFilter [ ManufacturerId=76 ManufacturerData=[7] ManufacturerDataMask=[-1] ]
+  Application ID                     : 1
+  UUID                               : f9203c85-f5d5-447b-9efb-75217ae4984d
+  Connections: 0
+
+GATT Advertiser Map
+  Total number of ongoing advertising                   : 1
+  Ongoing advertising:
+    android.uid.system:1000
+     Advertising ID                                     : 0
+      1:
+        └Start time                                     : 10-26 02:34:24
+        └Elapsed time                                   : 764202ms
+        └Duration(10ms unit)                            : 0
+        └Maximum number of extended advertising events  : 0
+      └Advertising:
+        └Interval(0.625ms)                              : 400
+        └TX POWER(dbm)                                  : 1
+        └Primary Phy                                    : LE_1M
+        └Secondary Phy                                  : LE_1M
+        └Legacy                                         : true
+        └Anonymous                                      : false
+        └Connectable                                    : true
+        └Scannable                                      : true
+        └Advertise Data:
+          └Include Device Name                          : true
+          └Include Tx Power Level                       : false
+          └Service Uuids                                : 
+            [0000feb-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+        └Scan Response:
+          └Include Device Name                          : false
+          └Include Tx Power Level                       : false
+          └Manufacturer Data (length of data)           : 1
+          └Service Data(UUID, length of data)           : 
+            [0000feb8-xxxx-xxxx-xxxx-xxxxxxxxxxxx, 2]
+
+GATT Client Map
+  Entries: 1
+
+  android.uid.system:1000
+  LE scans (started/stopped)                                  : 0 / 0
+  Scan time in ms (active/suspend/total)                      : 0 / 0 / 0
+  Scan time with mode in ms (Opp/LowPower/Balanced/LowLatency/AmbientDiscovery):0 / 0 / 0 / 0 / 0
+  Scan mode counter (Opp/LowPower/Balanced/LowLatency/AmbientDiscovery):0 / 0 / 0 / 0 / 0
+  Score                                                       : 0
+  Total number of results                                     : 0
+
+GATT Server Map
+  Entries: 2
+
+  android.uid.system:1000 (Registered)
+  LE scans (started/stopped)                                  : 0 / 0
+  Scan time in ms (active/suspend/total)                      : 0 / 0 / 0
+  Scan time with mode in ms (Opp/LowPower/Balanced/LowLatency/AmbientDiscovery):0 / 0 / 0 / 0 / 0
+  Scan mode counter (Opp/LowPower/Balanced/LowLatency/AmbientDiscovery):0 / 0 / 0 / 0 / 0
+  Score                                                       : 0
+  Total number of results                                     : 0
+  Application ID                     : 12
+  UUID                               : de751074-c8fc-4f7f-8022-582f4ffbbc36
+  Connections: 0
+
+  android.uid.bluetooth:1002 (Registered)
+  LE scans (started/stopped)                                  : 0 / 0
+  Scan time in ms (active/suspend/total)                      : 0 / 0 / 0
+  Scan time with mode in ms (Opp/LowPower/Balanced/LowLatency/AmbientDiscovery):0 / 0 / 0 / 0 / 0
+  Scan mode counter (Opp/LowPower/Balanced/LowLatency/AmbientDiscovery):0 / 0 / 0 / 0 / 0
+  Score                                                       : 0
+  Total number of results                                     : 0
+  Application ID                     : 7
+  UUID                               : 106f8f92-65d6-450d-bdfa-1c88ad37d11f
+  Connections: 0
+
+GATT Handle Map
+  Entries: 56
+  Requests: 0
+  7: [130] Service 00001855-0000-1000-8000-00805f9b34fb, started true
+  7: [132]   Characteristic 00002b51-0000-1000-8000-00805f9b34fb
+  8: [90] Service 0000184c-0000-1000-8000-00805f9b34fb, started true
+  8: [92]   Characteristic 00002bb3-0000-1000-8000-00805f9b34fb
+  8: [93]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  8: [95]   Characteristic 00002bb4-0000-1000-8000-00805f9b34fb
+  8: [97]   Characteristic 00002bb5-0000-1000-8000-00805f9b34fb
+  8: [98]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  8: [100]   Characteristic 00002bb6-0000-1000-8000-00805f9b34fb
+  8: [101]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  8: [103]   Characteristic 00002bb9-0000-1000-8000-00805f9b34fb
+  8: [104]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  8: [106]   Characteristic 00002bba-0000-1000-8000-00805f9b34fb
+  8: [108]   Characteristic 00002bbb-0000-1000-8000-00805f9b34fb
+  8: [109]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  8: [111]   Characteristic 00002bbd-0000-1000-8000-00805f9b34fb
+  8: [112]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  8: [114]   Characteristic 00002bbe-0000-1000-8000-00805f9b34fb
+  8: [115]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  8: [117]   Characteristic 00002bbf-0000-1000-8000-00805f9b34fb
+  8: [119]   Characteristic 00002bc0-0000-1000-8000-00805f9b34fb
+  8: [120]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  8: [122]   Characteristic 00002bc1-0000-1000-8000-00805f9b34fb
+  8: [123]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  8: [125]   Characteristic 00002bc2-0000-1000-8000-00805f9b34fb
+  8: [126]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  11: [40] Service 00001849-0000-1000-8000-00805f9b34fb, started true
+  11: [42]   Characteristic 00002b93-0000-1000-8000-00805f9b34fb
+  11: [43]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  11: [45]   Characteristic 00002b96-0000-1000-8000-00805f9b34fb
+  11: [46]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  11: [48]   Characteristic 00002b97-0000-1000-8000-00805f9b34fb
+  11: [49]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  11: [51]   Characteristic 00002b98-0000-1000-8000-00805f9b34fb
+  11: [52]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  11: [54]   Characteristic 00002b99-0000-1000-8000-00805f9b34fb
+  11: [55]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  11: [57]   Characteristic 00002b9a-0000-1000-8000-00805f9b34fb
+  11: [58]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  11: [60]   Characteristic 00002b9b-0000-1000-8000-00805f9b34fb
+  11: [61]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  11: [63]   Characteristic 00002ba1-0000-1000-8000-00805f9b34fb
+  11: [64]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  11: [66]   Characteristic 00002ba2-0000-1000-8000-00805f9b34fb
+  11: [68]   Characteristic 00002ba3-0000-1000-8000-00805f9b34fb
+  11: [69]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  11: [71]   Characteristic 00002ba4-0000-1000-8000-00805f9b34fb
+  11: [72]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  11: [74]   Characteristic 00002ba5-0000-1000-8000-00805f9b34fb
+  11: [75]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  11: [77]   Characteristic 00002bba-0000-1000-8000-00805f9b34fb
+  12: [134] Service 0000feb8-0000-1000-8000-00805f9b34fb, started true
+  12: [136]   Characteristic 7a442881-509c-47fa-ac02-b06a37d9eb76
+  12: [137]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+  12: [139]   Characteristic 7a442666-509c-47fa-ac02-b06a37d9eb76
+  12: [140]     Descriptor 00002902-0000-1000-8000-00805f9b34fb
+
+Profile: A2dpService
+  mActiveDevice: null
+  mMaxConnectedAudioDevices: 5
+  codecConfigPriorities:
+    SBC: 1001
+    AAC: 2001
+    aptX: 3001
+    aptX HD: 4001
+    LDAC: -1
+    Opus: 7001
+  mA2dpOffloadEnabled: true
+  codecConfigOffloading:
+    {codecName:SBC,mCodecType:0,mCodecPriority:0,mSampleRate:0x0(NONE),mBitsPerSample:0x0(NONE),mChannelMode:0x0(NONE),mCodecSpecific1:0,mCodecSpecific2:0,mCodecSpecific3:0,mCodecSpecific4:0}
+    {codecName:AAC,mCodecType:1,mCodecPriority:0,mSampleRate:0x0(NONE),mBitsPerSample:0x0(NONE),mChannelMode:0x0(NONE),mCodecSpecific1:0,mCodecSpecific2:0,mCodecSpecific3:0,mCodecSpecific4:0}
+    {codecName:aptX,mCodecType:2,mCodecPriority:0,mSampleRate:0x0(NONE),mBitsPerSample:0x0(NONE),mChannelMode:0x0(NONE),mCodecSpecific1:0,mCodecSpecific2:0,mCodecSpecific3:0,mCodecSpecific4:0}
+
+Profile: AvrcpTargetService:
+  AVRCP version: Invalid
+  List of MediaControllers: size=1
+    Media Player 2: dev.dworks.apps.anexplorer
+    MediaController (dev.dworks.apps.anexplorer@da8ab18) null
+    Current Data:
+      Song: { mediaId="currsong" title="Keine Angabe" artist="" album="" duration=0 trackPosition=1/1 image=null }
+      PlayState: PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=16100096, actions=7339653, custom actions=[], active item id=0, error=null}
+      Queue: size=0
+    BTAudio Playback State change Event:
+  
+  List of Browsers: size=0
+  BTAudio Active Player Events:
+    10-26 02:34:34.299 setActivePlayer(): setting player to com.amazon.avod.thirdpartyclient
+  
+  BTAudio Audio Playback State Events:
+  
+  BTAudio Media Key Events:
+  
+  AvrcpVolumeManager:
+    mCurrentDevice: null
+    Current System Volume: 3
+    Device Volume Memory Map:
+      Device Address    : Device Name    : Vol : AbsVol
+    BTAudio Volume Events:
+
+Profile: BatteryService
+
+Profile: CsipSetCoordinatorService
+  mFoundSetMemberToGroupId: 
+
+Profile: HapClientService
+
+Profile: HidHostService
+  mTargetDevice: null
+  mInputDevices:
+
+Profile: LeAudioService
+  isDualModeAudioEnabled: false
+  Active Groups information: 
+    currentlyActiveGroupId: -1
+    mActiveAudioOutDevice: null
+    mActiveAudioInDevice: null
+    mExposedActiveDevice: null
+    mHfpHandoverDevice:null
+    mLeAudioIsInbandRingtoneSupported:true
+
+Profile: TbsService
+TbsService instance:
+	Ringer Mode: 2
+	Current call list:
+	Silent mode: false
+Profile: MapClientService
+
+Profile: McpService
+Media Control Service  instance list:
+	MediaControlService instance:
+		Ccid = 2
+		Features:
+			PLAYER_NAME(BIT 1)
+			TRACK_CHANGED(BIT 4)
+			TRACK_TITLE(BIT 5)
+			TRACK_DURATION(BIT 6)
+			TRACK_POSITION(BIT 7)
+			PLAYBACK_SPEED(BIT 8)
+			SEEKING_SPEED(BIT 9)
+			PLAYING_ORDER(BIT 15)
+			PLAYING_ORDER_SUPPORTED(BIT 16)
+			MEDIA_STATE(BIT 17)
+			MEDIA_CONTROL_POINT(BIT 18)
+			MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19)
+			CONTENT_CONTROL_ID(BIT 22)
+			PLAYER_NAME(BIT 1)
+			TRACK_TITLE(BIT 5)
+			TRACK_DURATION(BIT 6)
+			TRACK_POSITION(BIT 7)
+			PLAYBACK_SPEED(BIT 8)
+			SEEKING_SPEED(BIT 9)
+			PLAYING_ORDER(BIT 15)
+			MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19)
+		Player name: Prime Video
+		CurrentPlaybackState = INACTIVE
+Profile: PbapClientService
+  isAuthServiceReady: true
+
+Profile: VolumeControlService
+
+Connection Events:
+  10-26 02:35:03.348 DISCONNECTED xx:xx:xx:xx:4e:21 reason=0
+  10-26 02:35:03.348 DISCONNECTED xx:xx:xx:xx:4e:21 reason=0
+  10-26 02:35:03.348 DISCONNECTED xx:xx:xx:xx:4e:21 reason=22
+  10-26 02:35:03.348 DISCONNECTED xx:xx:xx:xx:4e:21 reason=22
+  10-26 02:35:03.348 DISCONNECTED xx:xx:xx:xx:4e:21 reason=0
+  10-26 02:35:03.348 DISCONNECTED xx:xx:xx:xx:4e:21 reason=0
+  10-26 02:35:03.348 DISCONNECTED xx:xx:xx:xx:4e:21 reason=22
+  10-26 02:35:03.348 DISCONNECTED xx:xx:xx:xx:4e:21 reason=22
+  10-26 02:35:03.348 DISCONNECTED xx:xx:xx:xx:4e:21 reason=22
+  10-26 02:35:03.348 DISCONNECTED xx:xx:xx:xx:4e:21 reason=22
+  10-26 02:34:37.816 CONNECTED    xx:xx:xx:xx:4e:21
+  10-26 02:34:29.933 CONNECTED    xx:xx:xx:xx:4e:21
+  10-26 02:34:29.904 CONNECTED    xx:xx:xx:xx:4e:21
+  10-26 02:34:29.904 CONNECTED    xx:xx:xx:xx:4e:21
+  10-26 02:34:29.904 CONNECTED    xx:xx:xx:xx:4e:21
+  10-26 02:34:29.904 CONNECTED    xx:xx:xx:xx:4e:21
+
+Bond Events: 
+  Total Number of events: 4
+  Time          address            Function             State
+  02:34:29.778  xx:xx:xx:xx:4e:21  btif_dm_create_bond  BOND_STATE_NONE
+  02:34:29.778  xx:xx:xx:xx:4e:21  bond_state_changed   BOND_STATE_BONDING
+  02:34:30.083  xx:xx:xx:xx:4e:21  bond_state_changed   BOND_STATE_BONDING
+  02:35:00.083  xx:xx:xx:xx:4e:21  bond_state_changed   BOND_STATE_NONE
+
+Link Key Types:
+  xx:xx:xx:xx:01:18
+    BR: 
+    LE: PENC PID LID
+  xx:xx:xx:xx:c9:80
+    BR: 
+    LE: PENC PID LENC LID
+
+AVRCP Native State:
+  Devices (0 / 5):
+
+BLE Address Mapping: 
+  Device Address                  Identity Address
+  db:20:56:54:01:18 (Random Static)  db:20:56:54:01:18 (Random Static)
+  c0:d6:d5:3a:c9:80 (Random Static)  c0:d6:d5:3a:c9:80 (Random Static)
+
+A2DP State:
+  TxQueue:
+  Counts (enqueue/dequeue/readbuf)                        : 0 / 0 / 0
+  Last update time ago in ms (enqueue/dequeue/readbuf)    : 0 / 0 / 0
+  Frames per packet (total/max/ave)                       : 0 / 0 / 0
+  Counts (flushed/dropped/dropouts)                       : 0 / 0 / 0
+  Counts (max dropped)                                    : 0
+  Last update time ago in ms (flushed/dropped)            : 0 / 0
+  Counts (underflow)                                      : 0
+  Bytes (underflow)                                       : 0
+  Last update time ago in ms (underflow)                  : 0
+  Enqueue deviation counts (overdue/premature)            : 0 / 0
+  Enqueue overdue scheduling time in ms (total/max/ave)   : 0 / 0 / 0
+  Enqueue premature scheduling time in ms (total/max/ave) : 0 / 0 / 0
+  Dequeue deviation counts (overdue/premature)            : 0 / 0
+  Dequeue overdue scheduling time in ms (total/max/ave)   : 0 / 0 / 0
+  Dequeue premature scheduling time in ms (total/max/ave) : 0 / 0 / 0
+
+A2DP Source State: Enabled
+  Active peer: 00:00:00:00:00:00
+
+A2DP Sink State: Disabled
+
+Socket Events: 
+  Time        	Address          	State             	Role
+  02:34:24.318	00:00:00:00:00:00	STATE_LISTENING   	ROLE_LISTEN
+  02:34:24.318	00:00:00:00:00:00	STATE_LISTENING   	ROLE_LISTEN
+  02:34:24.319	00:00:00:00:00:00	STATE_LISTENING   	ROLE_LISTEN
+  02:34:24.319	00:00:00:00:00:00	STATE_LISTENING   	ROLE_LISTEN
+
+
+AVRCP Target Native Service: 0 devices
+
+Bluetooth Config:
+  Config Source: Not loaded
+  Devices loaded: 0
+  File created/tagged: 
+  File source: Empty
+
+Bluetooth HF Client BTA Statistics
+
+Bluetooth Wakelock Statistics:
+  Is acquired                    : false
+  Acquired/released count        : 2 / 2
+  Acquired/released error count  : 0 / 0
+  Last acquire/release error code: 0 / 0
+  Last acquired time (ms)        : 1696
+  Acquired time min/max/avg (ms) : 6 / 1696 / 851
+  Total acquired time (ms)       : 1702
+  Total run time (ms)            : 764355
+
+Bluetooth Memory Allocation Statistics:
+  Total allocated/free/used counts : 0 / 0 / 0
+  Total allocated/free/used octets : 0 / 0 / 0
+
+Bluetooth Alarms Statistics:
+  Total Alarms: 0
+
+Coordinated Set Service Client:
+  APP ID: 4
+  Groups:
+
+Hearing Access Service Client:
+ APP ID: 5 
+  "No known HAS devices"
+
+Hearing Aid Manager:
+  Hearing Aid Audio HAL:
+    Counts (underflow)                                      : 0
+    Bytes (underflow)                                       : 0
+    Last update time ago in ms (underflow)                  : 0
+
+Device Groups Manager:
+  Num. registered clients: 2
+  Groups:
+LeAudio Manager: 
+  APP ID: 10 
+  Active group: -1
+  reconnection mode: Targeted Announcements 
+  configuration: UNINITIALIZED  (0x00000000)
+  source metadata context type mask:  (0x0000)
+  sink metadata context type mask:  (0x0000)
+  TBS state: No calls
+  Start time: 
+ Speaker codec config (audio framework) 
+	sample rate: 48000,	chan: 2,	bits: 16,	data_interval_us: 10000
+ Microphone codec config (audio framework) 
+	sample rate: 16000,	chan: 2,	bits: 16,	data_interval_us: 10000
+ Speaker codec config (Bluetooth)
+	audio sender state: IDLE
+	sample rate: 0,	chan: 0,	bits: 0,	data_interval_us: 0
+ Microphone codec config (Bluetooth)
+	audio receiver state: IDLE
+	sample rate: 0,	chan: 0,	bits: 0,	data_interval_us: 0
+  ----------------
+   LE Audio Groups:
+
+  Not grouped devices:
+  LE AudioHalClient:
+    Counts (underflow)                                      : 0
+    Bytes (underflow)                                       : 0
+    Last update time ago in ms (underflow)                  : 0
+
+ AudioSetConfigurationProvider: 
+
+  === Configurations for context type: 1, num: 28 
+  name: DualDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: DualDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanStereoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+
+  === Configurations for context type: 2, num: 29 
+  name: DualDev_OneChanStereoSnk_OneChanMonoSrc_16_2_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_OneChanMonoSrc_16_2_1 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_OneChanMonoSrc_16_1_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_OneChanMonoSrc_16_1_1 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+  name: DualDev_OneChanDoubleStereoSnk_OneChanMonoSrc_16_2_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 4 
+     strategy: 1 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanDoubleStereoSnk_OneChanMonoSrc_16_2_1 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 4 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+  name: DualDev_OneChanDoubleStereoSnk_OneChanMonoSrc_16_1_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 4 
+     strategy: 1 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanDoubleStereoSnk_OneChanMonoSrc_16_1_1 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 4 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_2_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_2_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_1_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_1_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_OneChanMonoSrc_16_2_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_OneChanMonoSrc_16_2_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_OneChanMonoSrc_16_1_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_OneChanMonoSrc_16_1_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_2_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_2_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_1_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_1_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+  name: DualDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_48_4_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_16_1_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanMonoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_OneChanMonoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+
+  === Configurations for context type: 4, num: 28 
+  name: DualDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: DualDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanStereoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+
+  === Configurations for context type: 8, num: 28 
+  name: DualDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: DualDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanStereoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+
+  === Configurations for context type: 16, num: 28 
+  name: DualDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: DualDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanStereoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+
+  === Configurations for context type: 32, num: 8 
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_2_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_2_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_1_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_1_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_2_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_2_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_1_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_1_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+
+  === Configurations for context type: 64, num: 10 
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_2_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_2_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_1_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_1_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_2_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_2_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_1_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_1_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_16_1_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+
+  === Configurations for context type: 128, num: 28 
+  name: DualDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: DualDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanStereoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+
+  === Configurations for context type: 256, num: 28 
+  name: DualDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: DualDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanStereoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+
+  === Configurations for context type: 512, num: 29 
+  name: DualDev_OneChanStereoSnk_OneChanMonoSrc_16_2_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_OneChanMonoSrc_16_2_1 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_OneChanMonoSrc_16_1_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_OneChanMonoSrc_16_1_1 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+  name: DualDev_OneChanDoubleStereoSnk_OneChanMonoSrc_16_2_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 4 
+     strategy: 1 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanDoubleStereoSnk_OneChanMonoSrc_16_2_1 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 4 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+  name: DualDev_OneChanDoubleStereoSnk_OneChanMonoSrc_16_1_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 4 
+     strategy: 1 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanDoubleStereoSnk_OneChanMonoSrc_16_1_1 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 4 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_2_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_2_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_1_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_OneChanMonoSrc_16_1_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 2
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_OneChanMonoSrc_16_2_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_OneChanMonoSrc_16_2_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_OneChanMonoSrc_16_1_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_OneChanMonoSrc_16_1_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_2_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_2_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 10 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_1_Low_Latency 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 1 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_OneChanMonoSrc_16_1_1 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 2 
+     qos->max_transport_latency: 8 
+     channel count: 1
+  name: DualDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_48_4_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_16_1_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanMonoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_OneChanMonoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+
+  === Configurations for context type: 1024, num: 28 
+  name: DualDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: DualDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanStereoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+
+  === Configurations for context type: 2048, num: 28 
+  name: DualDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: DualDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: DualDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 2 
+     number of ASEs: 2 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_High_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 3 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_48_4_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 100 
+     channel count: 1
+  name: SingleDev_TwoChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 2
+  name: SingleDev_TwoChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 2 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 2
+  name: SingleDev_OneChanStereoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanStereoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_2_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 95 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_Balanced_Reliability 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSnk_16_1_2 
+    direction: Sink (speaker)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 13 
+     qos->max_transport_latency: 75 
+     channel count: 1
+  name: SingleDev_OneChanStereoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 2 
+     strategy: 1 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  name: SingleDev_OneChanMonoSrc_16_2_Balanced_Reliability 
+    direction: Source (mic)
+     number of devices: 1 
+     number of ASEs: 1 
+     strategy: 0 
+     qos->target latency: 2 
+     qos->retransmission_number: 0 
+     qos->max_transport_latency: 0 
+     channel count: 1
+  ----------------
+   ISO Manager:
+    Available credits: 3
+    Controller buffer size: 155
+    Num of ISO traffic callbacks: 0
+    CISes:
+    BISes:
+  ----------------
+  ----- ::le_audio -----
+::le_audio  2026-10-26 02:34:24.349 Initialized le_audio history
+
+Le Audio Broadcaster:
+
+Volume Control Manager:
+APP ID: 9
+  No VC devices:
+
+
+connection_manager state:
+	devices attempting connection: 2
+	 * xx:xx:xx:xx:c9:80: 
+		apps doing background connect: 6, 
+		 is in the allow list: true
+	 * xx:xx:xx:xx:01:18: 
+		apps doing background connect: 6, 
+		 is in the allow list: true
+
+BT Quality Report Events: 
+Event queue is empty.
+
+BLE Random Addresses: 
+ ----- shim::legacy::pan -----
+shim::legacy::pan Connections:0 roles configured:...[0x0] current:...[0x0] previous:...[0x0]
+ ----- shim::legacy::hid -----
+shim::legacy::hid status:BTIF_HH_ENABLED num_devices:0
+shim::legacy::hid   0: addr:xx:xx:xx:xx:01:18
+shim::legacy::hid   1: addr:xx:xx:xx:xx:c9:80
+ ----- shim::legacy::bta::dm -----
+shim::legacy::bta::dm  last 3 search state transitions
+shim::legacy::bta::dm    2026-10-26 02:34:26.526 state:       BTA_DM_SEARCH_IDLE event:BTA_DM_API_SEARCH_EVT
+shim::legacy::bta::dm    2026-10-26 02:34:29.775 state:     BTA_DM_SEARCH_ACTIVE event:BTA_DM_API_SEARCH_CANCEL_EVT
+shim::legacy::bta::dm    2026-10-26 02:34:29.776 state:       BTA_DM_SEARCH_IDLE event:BTA_DM_API_SEARCH_CANCEL_EVT
+shim::legacy::bta::dm  current bta_dm_search_state:BTA_DM_SEARCH_IDLE
+shim::legacy::dumpsys Dumping shim legacy targets:1
+ ----- shim::legacy::record -----
+shim::legacy::record 001 xx:xx:xx:xx:01:18    BLE cod:0x000000 remote_info:UNKNOWN        sm4:0x00 SecureConn:F name:""
+shim::legacy::record 002 xx:xx:xx:xx:c9:80    BLE cod:0x000000 remote_info:UNKNOWN        sm4:0x00 SecureConn:F name:""
+shim::legacy::stack Stack information ᛒᚼ
+shim::legacy::stack Classic inquiry:disabled
+shim::legacy::stack Le scan:enabled duration_s:60.763 results:29
+shim::legacy::stack Last 1 inquiry scans:
+shim::legacy::stack   2026-10-26 02:34:26.526 - 2026-10-26 02:34:29.775 duration_ms:3249  num_resp:10 std:0  rssi:0  ext:0  tBTM_INQUIRY_CMPL::CANCELED
+ ----- shim::legacy::acl -----
+shim::acl peer:c0:f1:b2:84:4e:21[RANDOM_DEVICE_ADDRESS] handle:0x0001 is_locally_initiated:true creation_time:2026-10-26 02:34:29.807 teardown_time:2026-10-26 02:35:03.348 disconnect_reason:CONNECTION_TERMINATED_BY_LOCAL_HOST
+shim::acl Le sources of initiated disconnects
+shim::acl   stack::l2cap::l2c_link::l2c_link_timeout All channels closed:1
+shim::acl Shadow le accept list              size:2   controller_max_size:128
+shim::acl   001 xx:xx:xx:xx:01:18[RANDOM]
+shim::acl   002 xx:xx:xx:xx:c9:80[RANDOM]
+shim::acl Shadow le address resolution list  size:2   controller_max_size:32
+shim::acl   001 db:20:56:54:01:18[RANDOM_DEVICE_ADDRESS]
+shim::acl   002 c0:d6:d5:3a:c9:80[RANDOM_DEVICE_ADDRESS]
+ ----- shim::legacy::l2cap -----
+ ----- shim::legacy::btm -----
+shim::legacy::btm  2026-10-26 02:34:24.254 Initialized btm history
+shim::legacy::btm  2026-10-26 02:34:24.301 ACL    Allow connection from    : xx:xx:xx:xx:01:18[random] Le
+shim::legacy::btm  2026-10-26 02:34:24.301 ACL    Allow connection from    : xx:xx:xx:xx:c9:80[random] Le
+shim::legacy::btm  2026-10-26 02:34:24.360 SCAN   Classic updated          : 00:00:00:00:00:00 inquiry_scan_enable:F page_scan_enable:F
+shim::legacy::btm  2026-10-26 02:34:24.360 SCAN   Classic updated          : 00:00:00:00:00:00 inquiry_scan_enable:F page_scan_enable:T
+shim::legacy::btm  2026-10-26 02:34:24.403 SCAN   Le scan started          : 00:00:00:00:00:00 
+shim::legacy::btm  2026-10-26 02:34:24.404 SCAN   Le scan stopped          : 00:00:00:00:00:00 duration_s: 0.001 results:0  
+shim::legacy::btm  2026-10-26 02:34:24.404 ADV    Le advert started        : 00:00:00:00:00:00 reg_id:-2
+shim::legacy::btm  2026-10-26 02:34:24.404 SCAN   Le scan started          : 00:00:00:00:00:00 
+shim::legacy::btm  2026-10-26 02:34:26.526 API    Device discovery         : 00:00:00:00:00:00 is_request_queued:F
+shim::legacy::btm  2026-10-26 02:34:26.526 SCAN   Classic inquiry started  : 00:00:00:00:00:00 
+shim::legacy::btm  2026-10-26 02:34:26.526 SCAN   Le inquiry started       : 00:00:00:00:00:00 
+shim::legacy::btm  2026-10-26 02:34:29.775 API    Cancel discovery         : 00:00:00:00:00:00 
+shim::legacy::btm  2026-10-26 02:34:29.775 SCAN   Classic inquiry canceled : 00:00:00:00:00:00 duration_s: 3.249 results:0 std:0 rssi:0 ext:0
+shim::legacy::btm  2026-10-26 02:34:29.775 SCAN   Le inquiry stopped       : 00:00:00:00:00:00 duration_s: 3.249 results:10 
+shim::legacy::btm  2026-10-26 02:34:29.775 SCAN   Le legacy scan stopped   : 00:00:00:00:00:00 duration_s:1792978469.775 results:11 
+shim::legacy::btm  2026-10-26 02:34:29.775 SCAN   Le legacy scan started   : 00:00:00:00:00:00 Duplicates:disable
+shim::legacy::btm  2026-10-26 02:34:29.776 API    Cancel discovery         : 00:00:00:00:00:00 
+shim::legacy::btm  2026-10-26 02:34:29.778 API    Create bond              : xx:xx:xx:xx:4e:21 transport:BT_TRANSPORT_AUTO
+shim::legacy::btm  2026-10-26 02:34:29.778 CBACK  Bond state changed       : xx:xx:xx:xx:4e:21 bt_status:success bond_state:1 reason:HCI_SUCCESS
+shim::legacy::btm  2026-10-26 02:34:29.778 SEC    Bonding initiated        : xx:xx:xx:xx:4e:21 BT_TRANSPORT_LE
+shim::legacy::btm  2026-10-26 02:34:29.779 ACL    Allow connection from    : xx:xx:xx:xx:4e:21[random] Le
+shim::legacy::btm  2026-10-26 02:34:29.779 SEC    Pairing state changed    : xx:xx:xx:xx:4e:21 IDLE => WAIT_AUTH_COMPLETE
+shim::legacy::btm  2026-10-26 02:34:29.797 SCAN   Le scan stopped          : 00:00:00:00:00:00 duration_s: 5.393 results:27 
+shim::legacy::btm  2026-10-26 02:34:29.807 ACL    Connection successful    : xx:xx:xx:xx:4e:21[random] Le
+shim::legacy::btm  2026-10-26 02:34:29.904 SMP    Security state changed   : xx:xx:xx:xx:4e:21[public] SMP_STATE_IDLE => SMP_STATE_WAIT_APP_RSP
+shim::legacy::btm  2026-10-26 02:34:29.904 SMP    Security state changed   : xx:xx:xx:xx:4e:21[public] SMP_STATE_WAIT_APP_RSP => SMP_STATE_PAIR_REQ_RSP
+shim::legacy::btm  2026-10-26 02:34:29.964 SMP    Security state changed   : xx:xx:xx:xx:4e:21[public] SMP_STATE_PAIR_REQ_RSP => SMP_STATE_PUBLIC_KEY_EXCH
+shim::legacy::btm  2026-10-26 02:34:30.025 SMP    Security state changed   : xx:xx:xx:xx:4e:21[public] SMP_STATE_PUBLIC_KEY_EXCH => SMP_STATE_SEC_CONN_PHS1_START
+shim::legacy::btm  2026-10-26 02:34:30.026 SMP    Security state changed   : xx:xx:xx:xx:4e:21[public] SMP_STATE_SEC_CONN_PHS1_START => SMP_STATE_WAIT_COMMITMENT
+shim::legacy::btm  2026-10-26 02:34:30.027 SMP    Security state changed   : xx:xx:xx:xx:4e:21[public] SMP_STATE_WAIT_COMMITMENT => SMP_STATE_WAIT_NONCE
+shim::legacy::btm  2026-10-26 02:34:30.083 SMP    Security state changed   : xx:xx:xx:xx:4e:21[public] SMP_STATE_WAIT_NONCE => SMP_STATE_SEC_CONN_PHS2_START
+shim::legacy::btm  2026-10-26 02:34:30.083 SMP    Security state changed   : xx:xx:xx:xx:4e:21[public] SMP_STATE_SEC_CONN_PHS2_START => SMP_STATE_WAIT_NONCE
+shim::legacy::btm  2026-10-26 02:34:30.083 SMP    Security state changed   : xx:xx:xx:xx:4e:21[public] SMP_STATE_WAIT_NONCE => SMP_STATE_WAIT_APP_RSP
+shim::legacy::btm  2026-10-26 02:34:30.083 CBACK  SSP ble request          : xx:xx:xx:xx:4e:21 name:"" BT_SSP_VARIANT_CONSENT
+shim::legacy::btm  2026-10-26 02:35:00.082 SMP    Security state changed   : xx:xx:xx:xx:4e:21[public] SMP_STATE_WAIT_APP_RSP => SMP_STATE_IDLE
+shim::legacy::btm  2026-10-26 02:35:00.083 SMP    Pairing failed           : xx:xx:xx:xx:4e:21 reason:SMP_RSP_TIMEOUT
+shim::legacy::btm  2026-10-26 02:35:00.083 CBACK  Bond state changed       : xx:xx:xx:xx:4e:21 bt_status:fail bond_state:0 reason:UNKNOWN[0xff]
+shim::legacy::btm  2026-10-26 02:35:00.104 SCAN   Le scan started          : 00:00:00:00:00:00 
+shim::legacy::btm  2026-10-26 02:35:00.104 SCAN   Le scan stopped          : 00:00:00:00:00:00 duration_s: 0.000 results:0  
+shim::legacy::btm  2026-10-26 02:35:00.104 SCAN   Le scan started          : 00:00:00:00:00:00 
+shim::legacy::btm  2026-10-26 02:35:03.083 ACL    Disconnection initiated  : xx:xx:xx:xx:4e:21[random] Le reason:HCI_ERR_PEER_USER comment:stack::l2cap::l2c_link::l2c_link_timeout All channels closed
+shim::legacy::btm  2026-10-26 02:35:03.348 ACL    Disconnected             : xx:xx:xx:xx:4e:21[random] Le reason:CONNECTION_TERMINATED_BY_LOCAL_HOST
+shim::legacy::btm  2026-10-26 02:35:03.348 BOND   Device removed           : xx:xx:xx:xx:4e:21 device_type:BLE bond_type:tBTM_SEC_DEV_REC::BOND_TYPE_PERSISTENT
+shim::legacy::btm  2026-10-26 02:35:03.348 ACL    Ignore connection from   : xx:xx:xx:xx:4e:21[random] Le
+shim::legacy::btm  2026-10-26 02:35:06.106 SCAN   Le scan stopped          : 00:00:00:00:00:00 duration_s: 6.002 results:8  
+shim::legacy::btm  2026-10-26 02:35:06.106 SCAN   Le scan started          : 00:00:00:00:00:00 
+shim::legacy::btm  2026-10-26 02:45:00.203 SCAN   Le scan stopped          : 00:00:00:00:00:00 duration_s:594.097 results:267
+shim::legacy::btm  2026-10-26 02:45:00.203 SCAN   Le scan started          : 00:00:00:00:00:00 
+shim::legacy::btm  2026-10-26 02:46:07.188 SCAN   Le scan stopped          : 00:00:00:00:00:00 duration_s:66.985 results:14 
+shim::legacy::btm  2026-10-26 02:46:07.847 SCAN   Le scan started          : 00:00:00:00:00:00 
+shim::legacy::btm  2026-10-26 02:46:07.847 SCAN   Le scan stopped          : 00:00:00:00:00:00 duration_s: 0.000 results:0  
+shim::legacy::btm  2026-10-26 02:46:07.848 SCAN   Le scan started          : 00:00:00:00:00:00 
+ ----- Filtering as Developer -----
+{
+  title: "----- Gd Dumpsys ------",
+  init_flags: {
+    values: [
+      {
+        flag: "always_send_services_if_gatt_disc_done",
+        value: "true"
+      },
+      {
+        flag: "always_use_private_gatt_for_debugging",
+        value: "false"
+      },
+      {
+        flag: "asha_packet_drop_frequency_threshold",
+        value: "60"
+      },
+      {
+        flag: "asha_phy_update_retry_limit",
+        value: "5"
+      },
+      {
+        flag: "asynchronously_start_l2cap_coc",
+        value: "true"
+      },
+      {
+        flag: "bluetooth_quality_report_callback",
+        value: "true"
+      },
+      {
+        flag: "bta_dm_clear_conn_id_on_client_close",
+        value: "true"
+      },
+      {
+        flag: "btaa_hci",
+        value: "true"
+      },
+      {
+        flag: "btm_dm_flush_discovery_queue_on_search_cancel",
+        value: "false"
+      },
+      {
+        flag: "classic_discovery_only",
+        value: "false"
+      },
+      {
+        flag: "clear_hidd_interrupt_cid_on_disconnect",
+        value: "true"
+      },
+      {
+        flag: "default_log_level",
+        value: "4"
+      },
+      {
+        flag: "delay_hidh_cleanup_until_hidh_ready_start",
+        value: "true"
+      },
+      {
+        flag: "device_iot_config_logging",
+        value: "false"
+      },
+      {
+        flag: "dynamic_avrcp_version_enhancement",
+        value: "true"
+      },
+      {
+        flag: "encryption_in_busy_state",
+        value: "true"
+      },
+      {
+        flag: "finite_att_timeout",
+        value: "false"
+      },
+      {
+        flag: "gatt_robust_caching_client",
+        value: "true"
+      },
+      {
+        flag: "gatt_robust_caching_server",
+        value: "false"
+      },
+      {
+        flag: "gd_core",
+        value: "false"
+      },
+      {
+        flag: "gd_hal_snoop_logger_filtering",
+        value: "true"
+      },
+      {
+        flag: "gd_hal_snoop_logger_socket",
+        value: "true"
+      },
+      {
+        flag: "gd_l2cap",
+        value: "false"
+      },
+      {
+        flag: "gd_link_policy",
+        value: "false"
+      },
+      {
+        flag: "gd_remote_name_request",
+        value: "false"
+      },
+      {
+        flag: "gd_rust",
+        value: "false"
+      },
+      {
+        flag: "hci_adapter",
+        value: "0"
+      },
+      {
+        flag: "hfp_dynamic_version",
+        value: "true"
+      },
+      {
+        flag: "irk_rotation",
+        value: "false"
+      },
+      {
+        flag: "leaudio_targeted_announcement_reconnection_mode",
+        value: "true"
+      },
+      {
+        flag: "logging_explicit_tag_settings",
+        value: "{}"
+      },
+      {
+        flag: "pass_phy_update_callback",
+        value: "true"
+      },
+      {
+        flag: "pbap_pse_dynamic_version_upgrade",
+        value: "false"
+      },
+      {
+        flag: "periodic_advertising_adi",
+        value: "true"
+      },
+      {
+        flag: "private_gatt",
+        value: "true"
+      },
+      {
+        flag: "queue_l2cap_coc_while_encrypting",
+        value: "true"
+      },
+      {
+        flag: "read_encryption_key_size",
+        value: "true"
+      },
+      {
+        flag: "redact_log",
+        value: "true"
+      },
+      {
+        flag: "rust_event_loop",
+        value: "true"
+      },
+      {
+        flag: "sco_codec_select_lc3",
+        value: "false"
+      },
+      {
+        flag: "sco_codec_timeout_clear",
+        value: "false"
+      },
+      {
+        flag: "sdp_return_classic_services_when_le_discovery_fails",
+        value: "true"
+      },
+      {
+        flag: "sdp_serialization",
+        value: "true"
+      },
+      {
+        flag: "sdp_skip_rnr_if_known",
+        value: "true"
+      },
+      {
+        flag: "set_min_encryption",
+        value: "true"
+      },
+      {
+        flag: "subrating",
+        value: "true"
+      },
+      {
+        flag: "trigger_advertising_callbacks_on_first_resume_after_pause",
+        value: "true"
+      },
+      {
+        flag: "use_unified_connection_manager",
+        value: "false"
+      }
+    ]
+  },
+  wakelock_manager_data: {
+    title: "Bluetooth Wakelock Statistics",
+    is_acquired: false,
+    is_native: true,
+    acquired_count: 1,
+    released_count: 1,
+    acquired_error_count: 0,
+    released_error_count: 0,
+    last_acquire_error_code: 0,
+    last_release_error_code: 0,
+    last_acquired_timestamp_millis: 945,
+    last_released_timestamp_millis: 16099965,
+    last_interval_millis: 945,
+    max_interval_millis: 945,
+    min_interval_millis: 945,
+    avg_interval_millis: 945,
+    total_interval_millis: 945,
+    total_time_since_reset_millis: 765348
+  },
+  shim_dumpsys_data: {
+    title: "----- Shim Dumpsys -----",
+    number_of_bundled_schemas: 8
+  },
+  hci_acl_manager_dumpsys_data: {
+    title: "----- Acl Manager Dumpsys -----",
+    le_filter_accept_list_count: 2,
+    le_filter_accept_list: [
+      "db:20:56:54:01:18[RANDOM_DEVICE_ADDRESS]",
+      "c0:d6:d5:3a:c9:80[RANDOM_DEVICE_ADDRESS]"
+    ],
+    le_connectability_state: "ConnectabilityState::ARMED",
+    le_create_connection_timeout_alarms_count: 0
+  },
+  hci_controller_dumpsys_data: {
+    title: "----- Hci Controller Dumpsys -----",
+    local_version_information: {
+      hci_version: "V_5_3",
+      hci_revision: 0,
+      lmp_version: "V_5_3",
+      manufacturer_name: 29,
+      lmp_subversion: 33710
+    },
+    acl_buffer_size: {
+      data_packet_length: 1024,
+      total_num_packets: 7
+    },
+    sco_buffer_size: {
+      data_packet_length: 240,
+      total_num_packets: 4
+    },
+    iso_buffer_size: {
+      data_packet_length: 155,
+      total_num_packets: 3
+    },
+    le_buffer_size: {
+      data_packet_length: 251,
+      total_num_packets: 16
+    },
+    le_connect_list_size: 128,
+    le_resolving_list_size: 32,
+    le_maximum_data_length: {
+      supported_max_tx_octets: 251,
+      supported_max_tx_time: 17040,
+      supported_max_rx_octets: 251,
+      supported_max_rx_time: 17040
+    },
+    le_maximum_advertising_data_length: 1650,
+    le_suggested_default_data_length: 27,
+    le_number_supported_advertising_sets: 16,
+    le_periodic_advertiser_list_size: 3,
+    local_supported_commands: [
+      {
+        index: 0,
+        value: 255
+      },
+      {
+        index: 1,
+        value: 255
+      },
+      {
+        index: 2,
+        value: 255
+      },
+      {
+        index: 3,
+        value: 3
+      },
+      {
+        index: 4,
+        value: 206
+      },
+      {
+        index: 5,
+        value: 255
+      },
+      {
+        index: 6,
+        value: 239
+      },
+      {
+        index: 7,
+        value: 255
+      },
+      {
+        index: 8,
+        value: 255
+      },
+      {
+        index: 9,
+        value: 255
+      },
+      {
+        index: 10,
+        value: 255
+      },
+      {
+        index: 11,
+        value: 31
+      },
+      {
+        index: 12,
+        value: 242
+      },
+      {
+        index: 13,
+        value: 15
+      },
+      {
+        index: 14,
+        value: 232
+      },
+      {
+        index: 15,
+        value: 254
+      },
+      {
+        index: 16,
+        value: 63
+      },
+      {
+        index: 17,
+        value: 247
+      },
+      {
+        index: 18,
+        value: 131
+      },
+      {
+        index: 19,
+        value: 255
+      },
+      {
+        index: 20,
+        value: 28
+      },
+      {
+        index: 21,
+        value: 0
+      },
+      {
+        index: 22,
+        value: 4
+      },
+      {
+        index: 23,
+        value: 0
+      },
+      {
+        index: 24,
+        value: 97
+      },
+      {
+        index: 25,
+        value: 255
+      },
+      {
+        index: 26,
+        value: 255
+      },
+      {
+        index: 27,
+        value: 255
+      },
+      {
+        index: 28,
+        value: 127
+      },
+      {
+        index: 29,
+        value: 56
+      },
+      {
+        index: 30,
+        value: 32
+      },
+      {
+        index: 31,
+        value: 245
+      },
+      {
+        index: 32,
+        value: 255
+      },
+      {
+        index: 33,
+        value: 240
+      },
+      {
+        index: 34,
+        value: 255
+      },
+      {
+        index: 35,
+        value: 255
+      },
+      {
+        index: 36,
+        value: 255
+      },
+      {
+        index: 37,
+        value: 255
+      },
+      {
+        index: 38,
+        value: 255
+      },
+      {
+        index: 39,
+        value: 23
+      },
+      {
+        index: 40,
+        value: 224
+      },
+      {
+        index: 41,
+        value: 239
+      },
+      {
+        index: 42,
+        value: 255
+      },
+      {
+        index: 43,
+        value: 255
+      },
+      {
+        index: 44,
+        value: 255
+      },
+      {
+        index: 45,
+        value: 255
+      },
+      {
+        index: 46,
+        value: 0
+      },
+      {
+        index: 47,
+        value: 0
+      },
+      {
+        index: 48,
+        value: 0
+      },
+      {
+        index: 49,
+        value: 0
+      },
+      {
+        index: 50,
+        value: 0
+      },
+      {
+        index: 51,
+        value: 0
+      },
+      {
+        index: 52,
+        value: 0
+      },
+      {
+        index: 53,
+        value: 0
+      },
+      {
+        index: 54,
+        value: 0
+      },
+      {
+        index: 55,
+        value: 0
+      },
+      {
+        index: 56,
+        value: 0
+      },
+      {
+        index: 57,
+        value: 0
+      },
+      {
+        index: 58,
+        value: 0
+      },
+      {
+        index: 59,
+        value: 0
+      },
+      {
+        index: 60,
+        value: 0
+      },
+      {
+        index: 61,
+        value: 0
+      },
+      {
+        index: 62,
+        value: 0
+      },
+      {
+        index: 63,
+        value: 0
+      }
+    ],
+    extended_lmp_features_array: [
+      9753459619217276671,
+      2,
+      853
+    ],
+    le_local_supported_features: 614163675647,
+    le_supported_states: 4398046511103,
+    vendor_capabilities: {
+      is_supported: 1,
+      max_advt_instances: 16,
+      offloaded_resolution_of_private_address: 1,
+      total_scan_results_storage: 10240,
+      max_irk_list_sz: 32,
+      filtering_support: 1,
+      max_filter: 64,
+      activity_energy_info_support: 1,
+      version_supported: 98,
+      total_num_of_advt_tracked: 64,
+      extended_scan_support: 1,
+      debug_logging_supported: 1,
+      le_address_generation_offloading_support: 0,
+      a2dp_source_offload_capability_mask: 31,
+      bluetooth_quality_report_support: 1
+    }
+  },
+  activity_attribution_dumpsys_data: {
+    title_device_wakeup: "----- Device-based Wakeup Attribution Dumpsys -----",
+    num_device_wakeup: 0,
+    device_wakeup_attribution: [
+
+    ],
+    title_device_activity: "----- Device-based Activity Attribution Dumpsys -----",
+    num_device_activity: 0,
+    device_activity_aggregation: [
+
+    ],
+    title_app_wakeup: "----- App-based Wakeup Attribution Dumpsys -----",
+    num_app_wakeup: 0,
+    app_wakeup_attribution: [
+
+    ],
+    title_app_activity: "----- App-based Activity Attribution Dumpsys -----",
+    num_app_activity: 0,
+    app_activity_aggregation: [
+
+    ]
+  }
+}

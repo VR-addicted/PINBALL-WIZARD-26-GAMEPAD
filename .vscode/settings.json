@@ -1,0 +1,19 @@
+{
+  "idf.currentSetup": "C:\\DEV\\.espressif\\v5.4.4\\esp-idf",
+  "idf.openOcdConfigs": [
+    "board/esp32p4-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32p4",
+    "ADF_PATH": "C:\\Espressif\\tools"
+  },
+  "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-18.1.2_20240912\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=D:\\Developement\\Workspace-Anti\\AG-PINBALL-WIZARD26\\PBWZ-GAMEPAD\\build"
+  ],
+  "idf.flashType": "UART",
+  "idf.portWin": "COM7",
+  "idf.port": "COM7"
+}
