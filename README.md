@@ -1,3 +1,12 @@
+> [!WARNING]
+> ![BETA DEVELOPMENT VERSION](https://img.shields.io/badge/%E2%9A%A0%EF%B8%8F%20BETA%20DEVELOPMENT%20VERSION-FF6600?style=for-the-badge)
+>
+> ## 🟠 BETA DEVELOPMENT VERSION
+>
+> **This is an active BETA development branch — NOT the stable release!**
+> - **Hardware Requirements:** This beta version **requires Hall sensor buttons** and may involve additional **hardware modifications**.
+> - **Software Status:** Firmware and software components may be **incomplete, untested, or contain bugs**. Use at your own risk.
+
 # 🕹️ PINBALL WIZARD 26 RGB (Next-Gen VR & Universal Pinball Controller)
 
 [![Platform](https://img.shields.io/badge/Platform-ESP32--P4%20(RISC--V%20360MHz)-blue.svg)](https://github.com/VR-addicted/PINBALL-WIZARD-26-GAMEPAD)
@@ -130,3 +139,17 @@ Built with passion for VR pinball, tactile arcade hardware, and open tinkering:
 <img src="PICTURES/thecreator.jpg" alt="The Creator" width="240" />
 
 *— Happy flipping! See you on the virtual tables.*
+
+---
+
+## ⚖️ AI-Generation Disclosure & Legal Notice
+
+* **AI-Generated Content:** All **code, graphics (GFX), and sound assets** in this repository are **AI-generated**.
+* **Manual Engineering:** Only the **CAD** and **PCB** files are manually created by the author (placing footprints without layout is manual work; AI may or may not play a role in future PCB layout).
+* 📄 **Full Details:** See [LEGAL.md](LEGAL.md) for the complete AI-generation disclosure and legal notice.
+
+> [!CAUTION]
+> **Liability Disclaimer & Builder Requirements (Haftungsausschluss)**
+> - **DIY at Your Own Risk:** Reproducing, modifying, or operating this hardware is strictly at your own risk. The author assumes no liability for any personal injury, property damage, or other losses.
+> - **Lithium Battery Warning:** This build involves **18650 Lithium-Ion batteries**. Improper handling, short-circuits, or incorrect charging can lead to **fire, explosion, or severe injury**. Handle lithium cells with extreme care and use appropriate protection circuits.
+> - **Skill Level:** This project is aimed at **intermediate to experienced builders** who have the skills to build or tune a 3D printer themselves—with those skills, you are well-equipped for this build.
