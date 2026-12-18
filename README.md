@@ -24,9 +24,9 @@ The **Pinball Wizard 26 (PBWZ-26)** is the next-generation evolution of the [Pin
 ### 🔗 Live 3D Model Preview (Fusion 360)
 Explore every screw, rotor pod, and cable channel directly in your browser:
 
-[![Pinball Wizard 26 RGB - 4.3" Display & 7-Segment Model](PICTURES/PBWZ26RGB-7SEG-P4-43Inch_display.JPEG)](https://a360.co/4cjfFVw)
+[![Pinball Wizard 26 RGB - 4.3" Display & 7-Segment Model](PICTURES/PBWZ26RGB-7SEG-P4-43Inch_display.JPEG)](https://a360.co/4klBXuF)
 
-👉 **[Open Interactive 3D Model in Browser](https://a360.co/4cjfFVw)**
+👉 **[Open Interactive 3D Model in Browser](https://a360.co/4klBXuF)**
 
 ---
 
