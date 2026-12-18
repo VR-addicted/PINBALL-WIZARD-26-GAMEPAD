@@ -30,6 +30,20 @@ Explore every screw, rotor pod, and cable channel directly in your browser:
 
 ---
 
+## 📸 Hardware & CAD Gallery
+
+| X-Ray & Wireless Foot Pedal | Main Body, Display & Telescopic Rods |
+| :---: | :---: |
+| ![PBWZ-26 X-Ray Cutaway & Foot Pedal](PICTURES/pbwz26-x-ray.jpg) | ![PBWZ-26 Main Body & Buttons](PICTURES/PBWZ26-mainbody-buttons.jpg) |
+| *X-Ray cutaway showing internal 18650 cells, rotor pod, speaker grille, wireless foot pedal & test print* | *Centerpiece with 4.3" touchscreen, 7-segment display, front buttons & telescopic aluminum rods* |
+
+| Standardized M3×10 mm Hardware | Modular Bottom Plates |
+| :---: | :---: |
+| ![PBWZ-26 Standardized M3 Screws](PICTURES/PBWZ26-screws-all-same-length-M3.jpg) | ![PBWZ-26 Two Different Bottom Plates](PICTURES/Two-Different_bottom-Plates.jpg) |
+| *All-same-length M3 × 10 mm screws & inserts across chassis and telescopic rails* | *Two bottom plate variants flanking the central ESP32-P4 4.3" display module* |
+
+---
+
 ## 🚀 Key Innovations
 
 ### ⚡ Dual-Chip RISC-V Architecture (ESP32-P4 + ESP32-C6)
