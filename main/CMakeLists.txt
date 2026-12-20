@@ -64,9 +64,9 @@ idf_component_register(
 # Compiler-Optimierungen für Echtzeit-Eingabe und Loop-Performance
 target_compile_options(${COMPONENT_LIB} PRIVATE -O2 -ffast-math)
 
-# Build version bump target executed on EVERY build
+# Build version bump target executed on EVERY build (Pre-Compile)
 add_custom_target(bump_build_version ALL
-    COMMAND "${PYTHON}" "${CMAKE_SOURCE_DIR}/update_version.py"
+    COMMAND "${PYTHON}" "${CMAKE_SOURCE_DIR}/update_version.py" --pre
     WORKING_DIRECTORY "${CMAKE_SOURCE_DIR}"
     COMMENT "Auto-incrementing build version counter..."
 )

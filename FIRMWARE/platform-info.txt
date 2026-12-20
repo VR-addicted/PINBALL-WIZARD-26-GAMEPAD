@@ -1,0 +1,147 @@
+{
+  "schema": "pbwz-platform-info-v1",
+  "projectId": "pbwz26-p4",
+  "name": "PBWZ-26 / P4",
+  "summary": "4.3\" MIPI-DSI Touch, QMI8658 1kHz Gyro, Audio & internal C6 radio flash",
+  "githubUrl": "https://github.com/VR-addicted/PINBALL-WIZARD-26-GAMEPAD",
+  "framework": "esp-idf",
+  "buildNumber": 262,
+  "version": "v1.262",
+  "versionSemantic": "1.0.262",
+  "updatedAt": "2026-12-20T04:36:08Z",
+  "buildDate": "2026-12-20",
+  "lastChange": "2026-12-20 05:36:08 | v1.262 | docs: add LEGAL.md [1c44be4]",
+  "hardware": {
+    "chipId": "ESP32-P4",
+    "shortChip": "ESP32-P4",
+    "arch": "RISC-V Dual-Core @ 400 MHz • 32MB HEX PSRAM • Internal C6 Radio",
+    "cpuArch": "RISC-V Dual-Core",
+    "cpuFreqMhz": 400,
+    "ramRequirement": "32MB HEX PSRAM @ 200 MHz (CONFIG_SPIRAM_SPEED_200M=y)",
+    "psramRequired": true,
+    "psramMode": "HEX",
+    "psramSpeedMhz": 200,
+    "imu": "QMI8658 @ 0x6B (1000 Hz)",
+    "bridge": "Internal SDIO 4-Bit @ 40 MHz -> ESP32-C6"
+  },
+  "flash": {
+    "defaultBaud": 921600,
+    "flashSize": "16MB",
+    "flashMode": "qio",
+    "flashFreq": "80m",
+    "bootloaderOffset": "0x2000",
+    "partitionTableOffset": "0x8000",
+    "appOffset": "0x10000",
+    "storageOffset": "0x610000",
+    "customPartitionTable": true,
+    "keepUserDataOffsets": [
+      "0x9000"
+    ],
+    "totalBundleSizeKB": 10467,
+    "totalBundleSizeFormatted": "10.22 MB",
+    "files": {
+      "bootloader": {
+        "name": "bootloader.bin",
+        "path": "FIRMWARE/bootloader.bin",
+        "offset": "0x2000",
+        "sizeBytes": 23696,
+        "sizeKB": 23,
+        "present": true,
+        "md5": "134e40d383ed83355e5b68a5a9598600"
+      },
+      "partitionTable": {
+        "name": "partition-table.bin",
+        "path": "FIRMWARE/partition-table.bin",
+        "offset": "0x8000",
+        "sizeBytes": 3072,
+        "sizeKB": 3,
+        "present": true,
+        "md5": "d72769eb0b6118fea79693360bca6765"
+      },
+      "firmware": {
+        "name": "firmware.bin",
+        "path": "FIRMWARE/firmware.bin",
+        "offset": "0x10000",
+        "sizeBytes": 1254384,
+        "sizeKB": 1225,
+        "present": true,
+        "md5": "36bece24101b74f9218ea6ad4d24e471"
+      },
+      "storage": {
+        "name": "storage.bin",
+        "path": "FIRMWARE/storage.bin",
+        "offset": "0x610000",
+        "sizeBytes": 9437184,
+        "sizeKB": 9216,
+        "present": true,
+        "md5": "b8ecbc340c61d8b69fda0d658dac1c7e"
+      }
+    },
+    "partitions": [
+      {
+        "name": "bootloader.bin",
+        "offset": "0x2000",
+        "sizeKB": 23
+      },
+      {
+        "name": "partition-table.bin",
+        "offset": "0x8000",
+        "sizeKB": 3
+      },
+      {
+        "name": "firmware.bin",
+        "offset": "0x10000",
+        "sizeKB": 1225
+      },
+      {
+        "name": "storage.bin",
+        "offset": "0x610000",
+        "sizeKB": 9216
+      }
+    ],
+    "partitionTableMap": [
+      {
+        "name": "nvs",
+        "type": "data",
+        "subtype": "nvs",
+        "offset": "0x9000",
+        "sizeKB": 16
+      },
+      {
+        "name": "phy_init",
+        "type": "data",
+        "subtype": "phy",
+        "offset": "0xd000",
+        "sizeKB": 4
+      },
+      {
+        "name": "otadata",
+        "type": "data",
+        "subtype": "ota",
+        "offset": "0xe000",
+        "sizeKB": 8
+      },
+      {
+        "name": "ota_0",
+        "type": "app",
+        "subtype": "ota_0",
+        "offset": "0x10000",
+        "sizeKB": 3072
+      },
+      {
+        "name": "ota_1",
+        "type": "app",
+        "subtype": "ota_1",
+        "offset": "0x310000",
+        "sizeKB": 3072
+      },
+      {
+        "name": "storage",
+        "type": "data",
+        "subtype": "littlefs",
+        "offset": "0x610000",
+        "sizeKB": 9216
+      }
+    ]
+  }
+}
