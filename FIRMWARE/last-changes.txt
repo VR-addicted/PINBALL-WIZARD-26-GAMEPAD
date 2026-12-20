@@ -1,0 +1,6 @@
+2026-12-20 05:36:08 | v1.262 | docs(beta): add LEGAL.md [044fc51]
+2026-12-18 05:55:55 | git | docs(beta): add BETA DEVELOPMENT VERSION banner, AI disclosure, and liability disclaimer [bc88382]
+2026-12-18 03:57:46 | git | docs: update Fusion 360 3D model preview link in README.md [b745295]
+2026-12-18 03:52:17 | git | docs: add hardware & CAD gallery images to README.md [41c9047]
+2026-12-17 17:50:16 | git | Update README.md and track esp_littlefs component sources [906afc2]
+2026-12-17 17:06:56 | git | Initial release upload: Pinball Wizard 26 RGB (ESP32-P4 + ESP32-C6) [44018c0]
