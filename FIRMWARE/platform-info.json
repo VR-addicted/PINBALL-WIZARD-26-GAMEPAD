@@ -8,9 +8,9 @@
   "buildNumber": 262,
   "version": "v1.262",
   "versionSemantic": "1.0.262",
-  "updatedAt": "2026-12-20T04:36:08Z",
-  "buildDate": "2026-12-20",
-  "lastChange": "2026-12-20 05:36:08 | v1.262 | docs: add LEGAL.md [1c44be4]",
+  "updatedAt": "2026-12-21T03:10:38Z",
+  "buildDate": "2026-12-21",
+  "lastChange": "2026-12-21 04:10:37 | v1.262 | chore(firmware): standardize FIRMWARE bundle, platform-info.txt and last-changes.txt [2380b53]",
   "hardware": {
     "chipId": "ESP32-P4",
     "shortChip": "ESP32-P4",
