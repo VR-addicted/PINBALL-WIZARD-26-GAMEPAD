@@ -1,3 +1,4 @@
+2026-12-21 04:10:38 | v1.262 | chore(firmware): standardize FIRMWARE bundle, platform-info.txt and last-changes.txt [6730635]
 2026-12-20 05:36:08 | v1.262 | docs(beta): add LEGAL.md [044fc51]
 2026-12-18 05:55:55 | git | docs(beta): add BETA DEVELOPMENT VERSION banner, AI disclosure, and liability disclaimer [bc88382]
 2026-12-18 03:57:46 | git | docs: update Fusion 360 3D model preview link in README.md [b745295]
