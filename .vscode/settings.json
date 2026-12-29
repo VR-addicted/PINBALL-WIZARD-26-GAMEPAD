@@ -11,7 +11,7 @@
   "clangd.arguments": [
     "--background-index",
     "--query-driver=**",
-    "--compile-commands-dir=D:\\Developement\\Workspace-Anti\\AG-PINBALL-WIZARD26\\PBWZ-GAMEPAD\\build"
+    "--compile-commands-dir=D:\\Developement\\Workspace-Anti\\AG-PINBALL-WIZARD26\\PBWZ26-GAMEPAD\\build"
   ],
   "idf.flashType": "UART",
   "idf.portWin": "COM7",

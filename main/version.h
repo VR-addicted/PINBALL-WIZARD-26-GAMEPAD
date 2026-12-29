@@ -17,5 +17,5 @@
 #define FW_BUILD_NUMBER       262
 #define FW_VERSION_STR        "v1.262"
 #define FW_FULL_VERSION_STR   "v1.262"
-#define FW_BUILD_DATE         "2026-12-20"
-#define FW_BUILD_TIME         "05:36:08"
+#define FW_BUILD_DATE         "2026-12-21"
+#define FW_BUILD_TIME         "04:10:37"

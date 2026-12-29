@@ -18,7 +18,7 @@ littlefs_create_partition_image(storage data FLASH_IN_PROJECT)
 add_custom_target(fw_bundle_postbuild ALL
     COMMAND "${PYTHON}" "${CMAKE_SOURCE_DIR}/update_version.py" --post --build-dir "${CMAKE_BINARY_DIR}" --project-name "${CMAKE_PROJECT_NAME}"
     WORKING_DIRECTORY "${CMAKE_SOURCE_DIR}"
-    COMMENT "Synchronizing standardized FIRMWARE/ bundle, platform-info.txt & last-changes.txt..."
+    COMMENT "Synchronizing standardized FIRMWARE/ bundle, platform-info.json & last-changes.txt..."
 )
 add_dependencies(fw_bundle_postbuild app bootloader partition_table_bin)
 if(TARGET littlefs_storage_bin)

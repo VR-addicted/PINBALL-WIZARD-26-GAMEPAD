@@ -11,7 +11,7 @@ Standardized output inside <PROJECT_ROOT>/FIRMWARE/:
   - partition-table.bin  (copied/renamed from partition-table.bin or partitions.bin)
   - storage.bin          (optional: copied/renamed from storage.bin / littlefs.bin / spiffs.bin)
   - last-changes.txt     (reverse-chronological commit log with YYYY-MM-DD HH:MM:SS at line start)
-  - platform-info.txt    (JSON metadata with chip, RAM, flash speed, offsets, sizes & MD5 for Online FlashTool)
+  - platform-info.json    (JSON metadata with chip, RAM, flash speed, offsets, sizes & MD5 for Online FlashTool)
 
 Usage:
   1) ESP-IDF (CMake):
@@ -769,7 +769,13 @@ def build_platform_info(root: Path, cfg: dict, vinfo: dict, last_change: str, bu
         },
     }
 
-    platform_file = firmware_dir / "platform-info.txt"
+    legacy_txt = firmware_dir / ("platform-info" + ".txt")
+    if legacy_txt.exists():
+        try:
+            legacy_txt.unlink()
+        except OSError:
+            pass
+    platform_file = firmware_dir / "platform-info.json"
     write_file_atomic_win(
         platform_file,
         (json.dumps(platform_payload, ensure_ascii=False, indent=2) + "\n").encode("utf-8"),
@@ -793,7 +799,7 @@ def run_post_build(root: Path, cfg: dict, build_dir: Path = None, project_name: 
     else:
         print(" Copied      : (metadata sync only — no new build binaries copied)")
     print(f" Changelog   : {last_change}")
-    print(" Generated   : FIRMWARE/version.txt, FIRMWARE/last-changes.txt, FIRMWARE/platform-info.txt")
+    print(" Generated   : FIRMWARE/version.txt, FIRMWARE/last-changes.txt, FIRMWARE/platform-info.json")
     print("=" * 74 + "\n")
 
 
@@ -834,7 +840,7 @@ def _try_register_platformio():
 def main():
     parser = argparse.ArgumentParser(description="Standardized ESP32 Firmware Auto-Versioning & Bundle Script")
     parser.add_argument("--pre", action="store_true", help="Pre-build: increment FIRMWARE/version.txt & generate C/C++ version header")
-    parser.add_argument("--post", action="store_true", help="Post-build: copy/rename binaries to FIRMWARE/, update last-changes.txt & platform-info.txt")
+    parser.add_argument("--post", action="store_true", help="Post-build: copy/rename binaries to FIRMWARE/, update last-changes.txt & platform-info.json")
     parser.add_argument("--sync-meta", action="store_true", help="Initialize/refresh FIRMWARE metadata & headers without incrementing build counter")
     parser.add_argument("--build-dir", type=str, default="", help="Path to build directory containing compiled .bin artifacts")
     parser.add_argument("--project-name", type=str, default="", help="CMake / PlatformIO project binary stem name")
