@@ -12,16 +12,6 @@
 >
 > 👉 Looking for the stable, field-tested release? Switch to the **[`main` branch](https://github.com/VR-addicted/PINBALL-WIZARD-26-GAMEPAD/tree/main)**.
 
-> [!NOTE]
-> **Field-Tested & Ready — More Uploads Coming Soon!**
-> The **Pinball Wizard 26** has been actively tested in this exact hardware & firmware state for **over 3 months** and has been running rock-solid. Everything here is already working in daily use—it just takes a little time to upload all the remaining finished materials.
->
-> **Coming shortly:**
-> - 📸 Additional photos, build details & **UI screenshots**
-> - 📖 Complete **User Manual** & **CAD files**
-> - 🌐 **Web Firmware Uploader** (flash directly from your browser)
-> - 📱 **Android Companion App** (runs on Android smartphones/tablets as well as directly on **Meta Quest** — *completely optional and not required to use the controller, just a nice-to-have!*)
-
 **The world’s first telescopic, ergonomically adaptive, and quad-powered VR & Universal Pinball Controller.**
 
 The **Pinball Wizard 26 (PBWZ-26)** is the next-generation evolution of the [Pinball Wizard 25](https://github.com/VR-addicted/PINBALL-WIZARD-25-GAMEPAD). Designed to bridge the gap between physical arcade haptics and virtual reality immersion, it delivers ultra-low-latency input, rich visual feedback, and true all-day VR power—whether you're playing *Pinball FX VR* on Meta Quest or pro-level pinball sims on PC.
