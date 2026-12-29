@@ -1,9 +1,16 @@
-# 🕹️ PINBALL WIZARD 26 RGB (Next-Gen VR & Universal Pinball Controller)
+# 🕹️ PINBALL WIZARD 26 RGB (Next-Gen VR & Universal Pinball Controller) — BETA
 
+[![Branch](https://img.shields.io/badge/Branch-BETA%20(Work%20in%20Progress)-orange.svg)](https://github.com/VR-addicted/PINBALL-WIZARD-26-GAMEPAD/tree/beta)
 [![Platform](https://img.shields.io/badge/Platform-ESP32--P4%20(RISC--V%20360MHz)-blue.svg)](https://github.com/VR-addicted/PINBALL-WIZARD-26-GAMEPAD)
 [![Co-Processor](https://img.shields.io/badge/Wireless-ESP32--C6%20(BT%205.x%20%2F%20Wi--Fi)-purple.svg)](https://github.com/VR-addicted/PINBALL-WIZARD-26-GAMEPAD)
 [![Framework](https://img.shields.io/badge/Framework-Pure%20ESP--IDF%205.4.4-green.svg)](https://github.com/VR-addicted/PINBALL-WIZARD-26-GAMEPAD)
-[![Status](https://img.shields.io/badge/Field%20Tested-3%2B%20Months%20Running%20Solid-brightgreen.svg)](https://github.com/VR-addicted/PINBALL-WIZARD-26-GAMEPAD)
+[![Status](https://img.shields.io/badge/Status-BETA%20%2F%20Under%20Construction-red.svg)](https://github.com/VR-addicted/PINBALL-WIZARD-26-GAMEPAD/tree/beta)
+
+> [!WARNING]
+> **BETA BRANCH — WORK IN PROGRESS (NOT FOR PRODUCTION)**
+> You are viewing the active **`beta` development branch**. Changes here are **still under construction**, may contain experimental features or bugs, and might **not be fully functional or field-tested** yet.
+>
+> 👉 Looking for the stable, field-tested release? Switch to the **[`main` branch](https://github.com/VR-addicted/PINBALL-WIZARD-26-GAMEPAD/tree/main)**.
 
 > [!NOTE]
 > **Field-Tested & Ready — More Uploads Coming Soon!**
